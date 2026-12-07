@@ -1,0 +1,14 @@
+{
+  "calibration_report.json": {
+    "sha256": "9f83963f5f33ad7dcf9aa667c109080077ddd2ea44a07c2b32394d3aefac201c",
+    "bytes": 6160
+  },
+  "development_trip_quality.csv": {
+    "sha256": "6f01edb5c119b8a934a9940fcb5114240498ca948fe21e96ef59015ae8b9a2d2",
+    "bytes": 32205
+  },
+  "vehicle_params_candidate.json": {
+    "sha256": "5083bd3758b84fdead6dbea0c76b6aeb76e5db98a4f809aa4fcfe5a0150549cf",
+    "bytes": 422
+  }
+}

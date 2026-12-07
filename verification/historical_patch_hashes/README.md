@@ -1,0 +1,1 @@
+These are original historical installation patch inventories, not expected to verify against all current files. The current compact tree is covered by SHA256SUMS.txt; the frozen source subsets are checked independently by tools/check_release.py. The 25E lists also remain at their original paths for lineage.

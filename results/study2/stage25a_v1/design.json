@@ -1,0 +1,163 @@
+{
+  "cap_s": 900,
+  "confirmatory_authorized": false,
+  "dev": [
+    320001,
+    320002,
+    320003,
+    320004,
+    320005,
+    320006,
+    320007,
+    320008,
+    320009,
+    320010,
+    320011,
+    320012,
+    320013,
+    320014,
+    320015,
+    320016,
+    320017,
+    320018,
+    320019,
+    320020,
+    320021,
+    320022,
+    320023,
+    320024,
+    320025,
+    320026,
+    320027,
+    320028,
+    320029,
+    320030
+  ],
+  "freeze_manifest": "616983c5b9e7c02467fd3d2040b731ce27638af6370dda32bcf758080a071fed",
+  "model_sha256": "9f3a95d8be49d953efbf8f162de2f2a8b2e3e2ad30db257d0d0093209f5d3a97",
+  "network_hashes": {
+    "ann_arbor": "cc85b9cc39b8519a9ea72826d9037d07fe4982abee4245ed1b4796e3078759c8",
+    "chicago": "dbf722a3b87d5268b80ca4115504255cdade7dbf983b6977970ca958ec738c4e"
+  },
+  "replay": [
+    [
+      "chicago",
+      310001,
+      "time_ride"
+    ],
+    [
+      "chicago",
+      310002,
+      "energy_oracle"
+    ],
+    [
+      "chicago",
+      310003,
+      "time_ride"
+    ],
+    [
+      "chicago",
+      310004,
+      "energy_oracle"
+    ],
+    [
+      "chicago",
+      310005,
+      "time_ride"
+    ],
+    [
+      "chicago",
+      310006,
+      "energy_oracle"
+    ],
+    [
+      "chicago",
+      310007,
+      "time_ride"
+    ],
+    [
+      "chicago",
+      310008,
+      "energy_oracle"
+    ],
+    [
+      "chicago",
+      310009,
+      "time_ride"
+    ],
+    [
+      "chicago",
+      310010,
+      "energy_oracle"
+    ],
+    [
+      "ann_arbor",
+      310001,
+      "time_ride"
+    ],
+    [
+      "ann_arbor",
+      310002,
+      "energy_oracle"
+    ],
+    [
+      "ann_arbor",
+      310003,
+      "time_ride"
+    ],
+    [
+      "ann_arbor",
+      310004,
+      "energy_oracle"
+    ],
+    [
+      "ann_arbor",
+      310005,
+      "time_ride"
+    ],
+    [
+      "ann_arbor",
+      310006,
+      "energy_oracle"
+    ],
+    [
+      "ann_arbor",
+      310007,
+      "time_ride"
+    ],
+    [
+      "ann_arbor",
+      310008,
+      "energy_oracle"
+    ],
+    [
+      "ann_arbor",
+      310009,
+      "time_ride"
+    ],
+    [
+      "ann_arbor",
+      310010,
+      "energy_oracle"
+    ]
+  ],
+  "source": {
+    "docs/STUDY2_PROTOCOL_DRAFT.md": "e0cbc954a582449ab816030ff99e4fd5158cf8bf202682fe9c8e934d51fc5a16",
+    "scripts/study2_dev.py": "eb128bb3978f90569b0cd2d83111ce193f334d7f2255e57a59d72484e514028f",
+    "scripts/study2_dispatch.py": "3da2d39e7d691c540f22a9d6823aa0007b54bbd97e65d9d4358585495c4a6007",
+    "scripts/study2_shadow.py": "2fae5a5ef1bf4206e88b2e0353fd1c8776f98ba65000bc09f9172248369f7d68",
+    "scripts/test_study2_shadow.py": "b237f5acd2742dac4b3605d32fd56dc9e82c3e63686686c2b521f3aa997b8448"
+  },
+  "status": "DEVELOPMENT_ONLY",
+  "study1": {
+    "results/step22/main": "39db14fcea1e55685becc7ece581fdcce87f2130745d28d6e8496967d10850e9",
+    "results/step24/amendment_A1_v1": "d4fa4673935af7ebaef81fca85e1bea2f458427b9f5c8ddfb08ffb43316b91ec",
+    "results/step24/amendments_A2_A5_v1": "498eb30405ce2270e8506f3e919cf8b904f53423e1c4eaf06004adf65436c9f0"
+  },
+  "versions": {
+    "networkx": "3.6.1",
+    "numpy": "2.4.6",
+    "python": "3.14.4",
+    "scipy": "1.17.1"
+  }
+}

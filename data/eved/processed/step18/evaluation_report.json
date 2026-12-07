@@ -1,0 +1,458 @@
+{
+  "status": "offline_evaluation_complete_runtime_candidate",
+  "model_sha256": "9f3a95d8be49d953efbf8f162de2f2a8b2e3e2ad30db257d0d0093209f5d3a97",
+  "validation_beats_distance_grade": true,
+  "scores": {
+    "train": {
+      "retained_trips": 303,
+      "partition_trips": 303,
+      "duration_s": 149386.30000000002,
+      "distance_km": 1284.9109278265694,
+      "support_fraction": 1.0,
+      "learned": {
+        "block": {
+          "n": 10804,
+          "mae_wh": 14.959603412990493,
+          "rmse_wh": 23.201358947886792,
+          "bias_wh": -5.050877647757839e-15,
+          "measured_wh": 218359.03330208332,
+          "predicted_wh": 218359.03330208326
+        },
+        "retained_trip": {
+          "n": 303,
+          "mae_wh": 181.23187764043283,
+          "rmse_wh": 271.8918275937212,
+          "bias_wh": -1.680914300306402e-13,
+          "measured_wh": 218359.03330208332,
+          "predicted_wh": 218359.03330208326
+        },
+        "vehicle": {
+          "10": {
+            "n": 114,
+            "mae_wh": 181.11382021151334,
+            "rmse_wh": 283.31421178147855,
+            "bias_wh": -114.01467379843264,
+            "measured_wh": 78058.14080902778,
+            "predicted_wh": 65060.46799600647
+          },
+          "455": {
+            "n": 189,
+            "mae_wh": 181.3030868832731,
+            "rmse_wh": 264.7639841005431,
+            "bias_wh": 68.77075562445114,
+            "measured_wh": 140300.89249305555,
+            "predicted_wh": 153298.5653060768
+          }
+        }
+      },
+      "distance_grade": {
+        "block": {
+          "n": 10804,
+          "mae_wh": 17.451208324374957,
+          "rmse_wh": 28.01564463920003,
+          "bias_wh": -9.962624779393185,
+          "measured_wh": 218359.03330208332,
+          "predicted_wh": 110722.83518551936
+        },
+        "retained_trip": {
+          "n": 303,
+          "mae_wh": 358.44768382212686,
+          "rmse_wh": 529.4672583751413,
+          "bias_wh": -355.23497728238937,
+          "measured_wh": 218359.03330208332,
+          "predicted_wh": 110722.83518551936
+        },
+        "vehicle": {
+          "10": {
+            "n": 114,
+            "mae_wh": 392.100597750521,
+            "rmse_wh": 540.7837634360851,
+            "bias_wh": -392.100597750521,
+            "measured_wh": 78058.14080902778,
+            "predicted_wh": 33358.67266546838
+          },
+          "455": {
+            "n": 189,
+            "mae_wh": 338.14910081769864,
+            "rmse_wh": 522.5229447771148,
+            "bias_wh": -332.99857128573854,
+            "measured_wh": 140300.89249305555,
+            "predicted_wh": 77364.16252005099
+          }
+        }
+      },
+      "trajectory_plant_privileged": {
+        "block": {
+          "n": 10804,
+          "mae_wh": 8.198939475966299,
+          "rmse_wh": 12.663596628403978,
+          "bias_wh": -4.2641042731494485,
+          "measured_wh": 218359.03330208332,
+          "predicted_wh": 172289.6507349767
+        },
+        "retained_trip": {
+          "n": 303,
+          "mae_wh": 209.81566321718367,
+          "rmse_wh": 363.52357998182435,
+          "bias_wh": -152.0441668881407,
+          "measured_wh": 218359.03330208332,
+          "predicted_wh": 172289.6507349767
+        },
+        "vehicle": {
+          "10": {
+            "n": 114,
+            "mae_wh": 248.22529827901926,
+            "rmse_wh": 395.6784484770352,
+            "bias_wh": -242.49996517464803,
+            "measured_wh": 78058.14080902778,
+            "predicted_wh": 50413.14477911791
+          },
+          "455": {
+            "n": 189,
+            "mae_wh": 186.6479468306797,
+            "rmse_wh": 342.67283205250294,
+            "bias_wh": -97.48352665183468,
+            "measured_wh": 140300.89249305555,
+            "predicted_wh": 121876.50595585881
+          }
+        }
+      }
+    },
+    "validation": {
+      "retained_trips": 60,
+      "partition_trips": 60,
+      "duration_s": 27514.600000000002,
+      "distance_km": 290.51418010135166,
+      "support_fraction": 0.991422805247225,
+      "learned": {
+        "block": {
+          "n": 1982,
+          "mae_wh": 17.44187381931099,
+          "rmse_wh": 27.49566100404423,
+          "bias_wh": 3.7805972139139987,
+          "measured_wh": 38688.69909722223,
+          "predicted_wh": 46181.842775199766
+        },
+        "retained_trip": {
+          "n": 60,
+          "mae_wh": 147.1828226226925,
+          "rmse_wh": 214.65426124058138,
+          "bias_wh": 124.88572796629235,
+          "measured_wh": 38688.69909722223,
+          "predicted_wh": 46181.84277519976
+        },
+        "vehicle": {
+          "10": {
+            "n": 23,
+            "mae_wh": 74.34942852192863,
+            "rmse_wh": 100.64520562758584,
+            "bias_wh": 54.21778429559853,
+            "measured_wh": 14563.969409722225,
+            "predicted_wh": 15810.97844852099
+          },
+          "455": {
+            "n": 37,
+            "mae_wh": 192.457635171816,
+            "rmse_wh": 261.5757650337427,
+            "bias_wh": 168.81444970753444,
+            "measured_wh": 24124.729687500003,
+            "predicted_wh": 30370.864326678773
+          }
+        }
+      },
+      "distance_grade": {
+        "block": {
+          "n": 1982,
+          "mae_wh": 18.036611531948427,
+          "rmse_wh": 30.130357092785175,
+          "bias_wh": -7.0830818453201605,
+          "measured_wh": 38688.69909722223,
+          "predicted_wh": 24650.03087979767
+        },
+        "retained_trip": {
+          "n": 60,
+          "mae_wh": 234.68878932396603,
+          "rmse_wh": 339.33997901307407,
+          "bias_wh": -233.97780362374263,
+          "measured_wh": 38688.69909722223,
+          "predicted_wh": 24650.03087979767
+        },
+        "vehicle": {
+          "10": {
+            "n": 23,
+            "mae_wh": 273.9992942994847,
+            "rmse_wh": 335.895546508577,
+            "bias_wh": -273.9992942994847,
+            "measured_wh": 14563.969409722225,
+            "predicted_wh": 8261.985640834073
+          },
+          "455": {
+            "n": 37,
+            "mae_wh": 210.2525294743193,
+            "rmse_wh": 341.4636011474174,
+            "bias_wh": -209.09957969017316,
+            "measured_wh": 24124.729687500003,
+            "predicted_wh": 16388.045238963594
+          }
+        }
+      },
+      "trajectory_plant_privileged": {
+        "block": {
+          "n": 1982,
+          "mae_wh": 6.464623862813146,
+          "rmse_wh": 9.91553727223161,
+          "bias_wh": 1.5490186493588802,
+          "measured_wh": 38688.69909722223,
+          "predicted_wh": 41758.85406025153
+        },
+        "retained_trip": {
+          "n": 60,
+          "mae_wh": 122.5508940021272,
+          "rmse_wh": 179.20099355807977,
+          "bias_wh": 51.169249383821615,
+          "measured_wh": 38688.69909722223,
+          "predicted_wh": 41758.85406025152
+        },
+        "vehicle": {
+          "10": {
+            "n": 23,
+            "mae_wh": 95.6168371683249,
+            "rmse_wh": 126.37287993851402,
+            "bias_wh": -90.07453346000649,
+            "measured_wh": 14563.969409722225,
+            "predicted_wh": 12492.255140142073
+          },
+          "455": {
+            "n": 37,
+            "mae_wh": 139.29368608800428,
+            "rmse_wh": 205.29921179804415,
+            "bias_wh": 138.96943871917426,
+            "measured_wh": 24124.729687500003,
+            "predicted_wh": 29266.59892010944
+          }
+        }
+      }
+    },
+    "test": {
+      "retained_trips": 61,
+      "partition_trips": 61,
+      "duration_s": 37546.40000000001,
+      "distance_km": 313.6551361574024,
+      "support_fraction": 1.0,
+      "learned": {
+        "block": {
+          "n": 2807,
+          "mae_wh": 14.042143620713404,
+          "rmse_wh": 21.524613414097605,
+          "bias_wh": 3.708898078180996,
+          "measured_wh": 44125.97367708333,
+          "predicted_wh": 54536.85058253739
+        },
+        "retained_trip": {
+          "n": 61,
+          "mae_wh": 194.9304657618007,
+          "rmse_wh": 289.5730741412921,
+          "bias_wh": 170.67011320416478,
+          "measured_wh": 44125.97367708333,
+          "predicted_wh": 54536.85058253739
+        },
+        "vehicle": {
+          "10": {
+            "n": 24,
+            "mae_wh": 96.09463482228323,
+            "rmse_wh": 114.06274467061898,
+            "bias_wh": 43.75523388431484,
+            "measured_wh": 14253.651708333335,
+            "predicted_wh": 15303.77732155689
+          },
+          "455": {
+            "n": 37,
+            "mae_wh": 259.04019393878497,
+            "rmse_wh": 360.2836363126583,
+            "bias_wh": 252.99327816839178,
+            "measured_wh": 29872.321968750006,
+            "predicted_wh": 39233.07326098049
+          }
+        }
+      },
+      "distance_grade": {
+        "block": {
+          "n": 2807,
+          "mae_wh": 14.22534911355895,
+          "rmse_wh": 23.77030340045669,
+          "bias_wh": -5.724028362498933,
+          "measured_wh": 44125.97367708333,
+          "predicted_wh": 28058.62606354883
+        },
+        "retained_trip": {
+          "n": 61,
+          "mae_wh": 267.1878076517091,
+          "rmse_wh": 342.98793006789185,
+          "bias_wh": -263.39914120548366,
+          "measured_wh": 44125.97367708333,
+          "predicted_wh": 28058.626063548832
+        },
+        "vehicle": {
+          "10": {
+            "n": 24,
+            "mae_wh": 250.46503458977023,
+            "rmse_wh": 307.66510644336273,
+            "bias_wh": -250.46503458977023,
+            "measured_wh": 14253.651708333335,
+            "predicted_wh": 8242.490878178847
+          },
+          "455": {
+            "n": 37,
+            "mae_wh": 278.03501179999364,
+            "rmse_wh": 364.0721752456748,
+            "bias_wh": -271.7888319832437,
+            "measured_wh": 29872.321968750006,
+            "predicted_wh": 19816.135185369985
+          }
+        }
+      },
+      "trajectory_plant_privileged": {
+        "block": {
+          "n": 2807,
+          "mae_wh": 4.9704823645277205,
+          "rmse_wh": 7.441139342563669,
+          "bias_wh": -0.2866549485648929,
+          "measured_wh": 44125.97367708333,
+          "predicted_wh": 43321.33323646168
+        },
+        "retained_trip": {
+          "n": 61,
+          "mae_wh": 103.85856941953016,
+          "rmse_wh": 149.51897411825655,
+          "bias_wh": -13.190826895436967,
+          "measured_wh": 44125.97367708333,
+          "predicted_wh": 43321.33323646168
+        },
+        "vehicle": {
+          "10": {
+            "n": 24,
+            "mae_wh": 97.10194678501047,
+            "rmse_wh": 148.81020699227602,
+            "bias_wh": -93.23775087823059,
+            "measured_wh": 14253.651708333335,
+            "predicted_wh": 12015.945687255798
+          },
+          "455": {
+            "n": 37,
+            "mae_wh": 108.24124356084023,
+            "rmse_wh": 149.97692398912852,
+            "bias_wh": 38.73150217448322,
+            "measured_wh": 29872.321968750006,
+            "predicted_wh": 31305.38754920588
+          }
+        }
+      }
+    },
+    "external_vehicle": {
+      "retained_trips": 10,
+      "partition_trips": 10,
+      "duration_s": 2703.5,
+      "distance_km": 32.20691619364656,
+      "support_fraction": 0.9943181818181818,
+      "learned": {
+        "block": {
+          "n": 176,
+          "mae_wh": 22.45652822187621,
+          "rmse_wh": 33.86925194100629,
+          "bias_wh": 0.4149717547200755,
+          "measured_wh": 4778.905152777777,
+          "predicted_wh": 4851.940181608512
+        },
+        "retained_trip": {
+          "n": 10,
+          "mae_wh": 89.18990479108682,
+          "rmse_wh": 114.43449095440363,
+          "bias_wh": 7.303502883073293,
+          "measured_wh": 4778.905152777778,
+          "predicted_wh": 4851.940181608511
+        },
+        "vehicle": {
+          "541": {
+            "n": 10,
+            "mae_wh": 89.18990479108682,
+            "rmse_wh": 114.43449095440363,
+            "bias_wh": 7.303502883073293,
+            "measured_wh": 4778.905152777778,
+            "predicted_wh": 4851.940181608511
+          }
+        }
+      },
+      "distance_grade": {
+        "block": {
+          "n": 176,
+          "mae_wh": 23.776843630920396,
+          "rmse_wh": 37.68660242213006,
+          "bias_wh": -12.283699488351438,
+          "measured_wh": 4778.905152777777,
+          "predicted_wh": 2616.9740428279247
+        },
+        "retained_trip": {
+          "n": 10,
+          "mae_wh": 216.19311099498532,
+          "rmse_wh": 299.21201933529454,
+          "bias_wh": -216.19311099498532,
+          "measured_wh": 4778.905152777778,
+          "predicted_wh": 2616.9740428279247
+        },
+        "vehicle": {
+          "541": {
+            "n": 10,
+            "mae_wh": 216.19311099498532,
+            "rmse_wh": 299.21201933529454,
+            "bias_wh": -216.19311099498532,
+            "measured_wh": 4778.905152777778,
+            "predicted_wh": 2616.9740428279247
+          }
+        }
+      },
+      "trajectory_plant_privileged": {
+        "block": {
+          "n": 176,
+          "mae_wh": 7.017347748979401,
+          "rmse_wh": 9.984988278352585,
+          "bias_wh": -2.495048945150753,
+          "measured_wh": 4778.905152777777,
+          "predicted_wh": 4339.776538431246
+        },
+        "retained_trip": {
+          "n": 10,
+          "mae_wh": 73.94297711890385,
+          "rmse_wh": 109.84110823218498,
+          "bias_wh": -43.912861434653294,
+          "measured_wh": 4778.905152777778,
+          "predicted_wh": 4339.776538431245
+        },
+        "vehicle": {
+          "541": {
+            "n": 10,
+            "mae_wh": 73.94297711890385,
+            "rmse_wh": 109.84110823218498,
+            "bias_wh": -43.912861434653294,
+            "measured_wh": 4778.905152777778,
+            "predicted_wh": 4339.776538431245
+          }
+        }
+      }
+    }
+  },
+  "versions": {
+    "python": "3.14.4",
+    "numpy": "2.4.6"
+  },
+  "source_sha256": {
+    "scripts/step18_train.py": "f12b88f817c330d122920a5f415959d781a301429a086e14e36f4947ad0b442a",
+    "src/fleets/energy/learned.py": "cb7c9731809493f3dda16de0d1e8becfae259f6a37fd0f4ff30c171a78f6213a",
+    "src/fleets/energy/information.py": "c44ce9887ff16779c2f9c202daebad886bb50470cccc4e6ef96803349f9ee167"
+  },
+  "limitations": [
+    "Measured blocks use realized speed/elevation summaries; dispatch uses planned distance/time/grade, a domain shift.",
+    "Three BEVs, same model, unknown actual passenger load; incremental load effect is physics-only.",
+    "The trajectory plant sees actual speed endpoints and is not an equal-information baseline.",
+    "No empirical plant residual injection. No held-out-driven refit."
+  ]
+}

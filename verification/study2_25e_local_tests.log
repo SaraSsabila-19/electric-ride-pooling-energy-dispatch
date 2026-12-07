@@ -1,0 +1,3 @@
+Local smoke PASS: 60 real development checkpoints (3 seeds per network, 10 arms), checkpoint result hash, metric/diagnostic export, frozen analysis of 8 contrasts, JSON finite serialization and ZIP round trip.
+Existing Study 2 25C tests: 5/5 PASS.
+Full 7200 confirmatory checkpoint audit is pending on the research machine. No simulator run executed.

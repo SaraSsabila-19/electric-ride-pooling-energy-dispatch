@@ -1,0 +1,18 @@
+{
+  "reference_vehicle_params.json": {
+    "sha256": "63623642fec53e00eb9aede21267cea05e5598d5f64763d38b105841018f2d00",
+    "bytes": 365
+  },
+  "residual_report.json": {
+    "sha256": "de93f82781b99f00918110dff159b7019391828794ad8b7bb3391847602efbe7",
+    "bytes": 15984
+  },
+  "train_block_residuals.csv": {
+    "sha256": "e2e23df9f7a37c7acb04cf2fff7a89d96a09335b328fa267949d20b301c10fbe",
+    "bytes": 1405232
+  },
+  "validation_block_residuals.csv": {
+    "sha256": "04d3d6761e555bbb115603b800769641cce589f534b4d166776f1d6f7a572c34",
+    "bytes": 259320
+  }
+}

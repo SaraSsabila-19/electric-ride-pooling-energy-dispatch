@@ -1,0 +1,19 @@
+{
+  "design_sha256": "64985f8c65c51c07e1214a125872998bbfe3a290e6030310257ea6dd39958b5f",
+  "files": {
+    "design.json": "7ecc0d852fd975ac9bea8ea4d8abd1c708bcf4bccfc46f42d659ba96a1dc88d7",
+    "pooling_report.json": "f21637481168a781a6a1644191f378fdf1c40ffdcaaa9cc9f50852db6d9c8d8e",
+    "runs/ann_arbor_authorized_subset_energy_oracle.json": "0f2d061eea7e2a567aeedc2f872c065831568c5959f882190b4e8eabf24cd2a7",
+    "runs/ann_arbor_authorized_subset_time_ride.json": "7684e6d85ac235d029635f852264e5a6dd6617e058fffe41e592c6f0d3deb029",
+    "runs/ann_arbor_negative_time_ride.json": "1fb191d625fa7a98f17fab93cdd4dbbcd1a6638e066ed799381b991a59e2a5d7",
+    "runs/ann_arbor_paired_waves_energy_oracle.json": "3cb7f47c73d1d58c450756ee4476ab37981b528f3158fcab09aec406429c6b47",
+    "runs/ann_arbor_paired_waves_time_ride.json": "939f24a0b9d53a5bada1a046a86570db32cca63f82ee871b6731c39c4d268801",
+    "runs/ann_arbor_positive_time_ride.json": "0678cdf501aee88a01f3c3bc29e55f186137ccada67d39d99ffc85ab4299b112",
+    "runs/chicago_authorized_subset_energy_oracle.json": "33387f0a5989d0a2a196a34d08658fb407ed346a2dd1818a199d89ffbe8ad463",
+    "runs/chicago_authorized_subset_time_ride.json": "2288e6be10445fd9737112c520397a2795b9752a04c829345f22b7759dd6c67f",
+    "runs/chicago_negative_time_ride.json": "76c167f1437777ff6981a41beed8b64d3be6ecb0bdf088fbaff49f10a1eb3650",
+    "runs/chicago_paired_waves_energy_oracle.json": "4c524b34b73ba4e218241157bb0198f792710c9de01a8de6a86b0a8a685d6574",
+    "runs/chicago_paired_waves_time_ride.json": "3c97bcf2b7db82abab4801c16e2b989dd12e85b22a6828cf45e5828416dd0b3a",
+    "runs/chicago_positive_time_ride.json": "abc8207658f3f0c708d4c70f9d8d8acf6774db9c4d211db09802920285c7f01b"
+  }
+}

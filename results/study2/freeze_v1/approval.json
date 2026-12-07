@@ -1,0 +1,6 @@
+{
+  "approval_method": "author runs explicit --approve-protocol command",
+  "approved_protocol_sha256": "39d87cf6caa7fb2d3253fc4ddb108376dbbf5420079a14194fc2be3de945dbcb",
+  "approved_utc": "2026-12-06T10:55:11.043446+00:00",
+  "confirmatory_execution_started": false
+}

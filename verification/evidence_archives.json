@@ -1,0 +1,56 @@
+[
+  {
+    "archive": "Fleets_FINAL_evidence.zip",
+    "sha256": "ba4324a843bd14fb8cfc2acd6822975cddc13abbb2c59059062e444581a27d17",
+    "entries_verified": 481,
+    "bytes": 4010518
+  },
+  {
+    "archive": "Fleets_EXTENDED_evidence.zip",
+    "sha256": "d2f7640e90d8eb67fac162cd4c801e3f158fbb7bd43716e19cb482dfe8d41fe5",
+    "entries_verified": 5483,
+    "bytes": 20810241
+  },
+  {
+    "archive": "Fleets_STUDY2_25A_development_evidence.zip",
+    "sha256": "608a4162052c1c7ba8d86f4a0e081567d2dea87ba56fbad33dea9b69a6a02ed5",
+    "entries_verified": 82,
+    "bytes": 2875011
+  },
+  {
+    "archive": "Fleets_STUDY2_25B_development_evidence.zip",
+    "sha256": "7988d44f1d14906a960ea243045a8ff1cf1ec3f59ea1515b8625f9ebee3a2553",
+    "entries_verified": 542,
+    "bytes": 19515524
+  },
+  {
+    "archive": "Fleets_STUDY2_25E_confirmatory_evidence.zip",
+    "sha256": "831adc301abfeaf73c41cb55e3089b4fafe92fb53faa45c7ac9fb24039cb885f",
+    "entries_verified": 7281,
+    "bytes": 262946069
+  },
+  {
+    "archive": "Fleets_STEP26BC_reanalysis_support.zip",
+    "sha256": "369eb155996ad2129e3bff58e47911dadd42f3486a29e3fdd01666647895360f",
+    "entries_verified": null,
+    "bytes": 31286690
+  },
+  {
+    "archive": "Fleets_STEP24C_R1_reanalysis.zip",
+    "sha256": "7b7df3336f8387d5f54258cd10f72a6c0a2d6ef7cbe48750fc7c04dab364e2d9",
+    "entries_verified": null,
+    "bytes": 114045
+  },
+  {
+    "archive": "Fleets_STEP24C_R2_support.zip",
+    "sha256": "0aab085ff7c5466ef3af6e156e31290d5161eb082d06d174151c38408c88ae81",
+    "entries_verified": null,
+    "bytes": 489995
+  },
+  {
+    "archive": "Fleets_STEP26_review_support.zip",
+    "sha256": "eb1b427b4c9ed10f43cc3971b70b7e211cad29aa0eb21a1eec6669460e8fbff4",
+    "entries_verified": null,
+    "bytes": 130972
+  }
+]

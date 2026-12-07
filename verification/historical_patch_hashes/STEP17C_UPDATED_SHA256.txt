@@ -1,0 +1,3 @@
+ab234e343e95d166bc2ba194c18f29f090f683584884edaa226bdc6af68429e7  scripts/step17c_eved.py
+d13068e210c1a2b45cd94a0b79a4e56e99cada7381112262ae4481864a3df2bf  scripts/test_step17c_eved.py
+c78dc74de7288cfba3f895acfbb5f645e899f7afbce1e2cd9fc3a791ce10310b  docs/STEP17C_EVED.md

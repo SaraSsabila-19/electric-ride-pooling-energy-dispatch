@@ -1,0 +1,25 @@
+{
+  "authorization_for_main_campaign": false,
+  "cap": 90,
+  "margin_s": 0.001,
+  "prior_design": "414ab696f73f6e850e29e40baa18668c35e52887e382064b1a10381a2275e7e7",
+  "prior_manifest": "3bec73fdf7410bcd71ba9263cb498ad80967cda12cdf2f186e4282d13acb983c",
+  "probe": [
+    "chicago_on_22104_time_ride",
+    "chicago_flat_off_22120_placebo",
+    "ann_arbor_on_22101_time_ride",
+    "ann_arbor_on_22101_energy_learned",
+    "ann_arbor_off_22101_energy_oracle",
+    "ann_arbor_on_22103_error_1000"
+  ],
+  "replay": [
+    "chicago_on_22102_time_ride",
+    "chicago_on_22102_energy_learned",
+    "chicago_flat_off_22104_energy_oracle",
+    "chicago_flat_off_22103_placebo",
+    "ann_arbor_on_22102_time_ride",
+    "ann_arbor_off_22105_energy_oracle"
+  ],
+  "script_sha256": "ea71b95549063681508faa23fd41a607378f2394e43b18aca01711c7f113faf1",
+  "status": "development_recovery_only"
+}

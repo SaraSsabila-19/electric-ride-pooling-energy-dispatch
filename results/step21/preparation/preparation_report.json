@@ -1,0 +1,480 @@
+{
+  "authorization_for_main_campaign": false,
+  "limitations": [
+    "No larger simulation or new power estimates executed",
+    "Ann Arbor is a candidate; not certified hilly, no observed demand or validated road-deck grades",
+    "Candidate Chicago windows are adjacent weekday historical bins; arrivals are reconstructed, not observed",
+    "Stop at every node is only a same-path timing sensitivity; no realistic motion validation",
+    "Insertion panel is small, constructed and model-relative, not measured decision-time truth",
+    "Empirical residual transfer and final statistical decisions remain unresolved"
+  ],
+  "model_sha256": "9f3a95d8be49d953efbf8f162de2f2a8b2e3e2ad30db257d0d0093209f5d3a97",
+  "network": {
+    "ann_arbor": {
+      "bbox": [
+        42.24,
+        -83.79,
+        42.32,
+        -83.7
+      ],
+      "before_scc": {
+        "edges": 53564,
+        "nodes": 27683
+      },
+      "default_speed_edges": 36938,
+      "demand": "not acquired; any later synthetic demand must be explicitly labeled",
+      "directed_length_km": 1207.1560511175987,
+      "edges": 51454,
+      "grade_known_edges": 51189,
+      "grade_missing_length_fraction": 0.008454558316009613,
+      "grade_percentiles": [
+        -0.22058807377348852,
+        -0.052362996312265216,
+        -1.152397344571531e-05,
+        0.05233836651809753,
+        0.22485624857697867
+      ],
+      "known_grade_length_km": 1196.9500798869026,
+      "known_length_fraction_above_abs_grade": {
+        "0.03": 0.25254447321474943,
+        "0.05": 0.094189916573467,
+        "0.1": 0.0075873748712722575,
+        "0.15": 0.0006803547288080373,
+        "0.2": 4.9547598736130836e-05
+      },
+      "length_weighted_mean_abs_grade": 0.021742976698834036,
+      "missing_elevation_reasons": {
+        "bridge_tunnel_adjacent": 108,
+        "implausible_slope_endpoints": 2
+      },
+      "nodes": 26269,
+      "osm_snapshot_requested": "2024-06-12T22:00:00Z",
+      "way_audit": {
+        "ways_excluded": 3924,
+        "ways_seen": 8215
+      }
+    },
+    "chicago": {
+      "default_speed_edges": 33190,
+      "directed_length_km": 851.0871718470066,
+      "edges": 34761,
+      "grade_known_edges": 31992,
+      "grade_missing_length_fraction": 0.08797646628484379,
+      "grade_percentiles": [
+        -0.22745583713682277,
+        -0.017886776944626266,
+        2.0535568796597756e-05,
+        0.01816018326914618,
+        0.22745583713682277
+      ],
+      "known_grade_length_km": 776.2115299675506,
+      "known_length_fraction_above_abs_grade": {
+        "0.03": 0.02293454085768261,
+        "0.05": 0.004584112982569794,
+        "0.1": 0.0007069402129140268,
+        "0.15": 0.00015225058525936806,
+        "0.2": 3.862451896333383e-05
+      },
+      "length_weighted_mean_abs_grade": 0.005124378800533393,
+      "nodes": 19648
+    }
+  },
+  "pilot_manifest_sha256": "b337da49514a9ac5e63df96e0cb86b5a5d630f2277a222a850b16105ba766a35",
+  "routing": {
+    "ann_arbor": {
+      "cached_wall_s": 0.26553450801293366,
+      "exact_matches": 16,
+      "median_node_stop_time_ratio": 3.605001176469338,
+      "pairs": 16,
+      "records": [
+        {
+          "cached_wall_s": 0.01327951699931873,
+          "constant_s": 314.604256036386,
+          "distance_m": 4169.707621461688,
+          "edges": 162,
+          "node_stop_same_path_s": 1157.8374890821335,
+          "reference_wall_s": 0.03176945700397482,
+          "source": "4993700096",
+          "target": "2037528012"
+        },
+        {
+          "cached_wall_s": 0.015371911998954602,
+          "constant_s": 334.05244766730124,
+          "distance_m": 4300.386757502861,
+          "edges": 184,
+          "node_stop_same_path_s": 1256.167549075709,
+          "reference_wall_s": 0.035183558000426274,
+          "source": "9699296094",
+          "target": "4221834672"
+        },
+        {
+          "cached_wall_s": 0.011344587001076434,
+          "constant_s": 349.79280157477564,
+          "distance_m": 4483.294062915752,
+          "edges": 168,
+          "node_stop_same_path_s": 1208.6553270812274,
+          "reference_wall_s": 0.026502234999497887,
+          "source": "4444962990",
+          "target": "62527601"
+        },
+        {
+          "cached_wall_s": 0.03158440600236645,
+          "constant_s": 709.3751428405162,
+          "distance_m": 9158.59786456031,
+          "edges": 368,
+          "node_stop_same_path_s": 2578.8413985793945,
+          "reference_wall_s": 0.07861602200136986,
+          "source": "62562522",
+          "target": "62544170"
+        },
+        {
+          "cached_wall_s": 0.0012977209989912808,
+          "constant_s": 156.74357679354225,
+          "distance_m": 1725.2608162013803,
+          "edges": 88,
+          "node_stop_same_path_s": 527.5505505481175,
+          "reference_wall_s": 0.003394589999516029,
+          "source": "4666710062",
+          "target": "62519599"
+        },
+        {
+          "cached_wall_s": 0.0028568940033437684,
+          "constant_s": 228.86428225790058,
+          "distance_m": 2957.4593717648304,
+          "edges": 73,
+          "node_stop_same_path_s": 643.0069583735657,
+          "reference_wall_s": 0.006642199005000293,
+          "source": "6801623365",
+          "target": "4103684180"
+        },
+        {
+          "cached_wall_s": 0.013809848998789676,
+          "constant_s": 438.9851663839375,
+          "distance_m": 7347.4150503935425,
+          "edges": 220,
+          "node_stop_same_path_s": 1798.4926775652261,
+          "reference_wall_s": 0.03255634499510052,
+          "source": "11211460097",
+          "target": "4398714106"
+        },
+        {
+          "cached_wall_s": 0.0120973140001297,
+          "constant_s": 506.5737837692784,
+          "distance_m": 5874.038130584424,
+          "edges": 258,
+          "node_stop_same_path_s": 1752.6968862986519,
+          "reference_wall_s": 0.027133819996379316,
+          "source": "4387237224",
+          "target": "62558030"
+        },
+        {
+          "cached_wall_s": 0.028080636002414394,
+          "constant_s": 501.87157194087365,
+          "distance_m": 7048.425086637294,
+          "edges": 256,
+          "node_stop_same_path_s": 1835.6368596355724,
+          "reference_wall_s": 0.06212836500344565,
+          "source": "6801512036",
+          "target": "29319542"
+        },
+        {
+          "cached_wall_s": 0.010015749001468066,
+          "constant_s": 373.3799534483097,
+          "distance_m": 4933.479112695938,
+          "edges": 162,
+          "node_stop_same_path_s": 1242.037804270222,
+          "reference_wall_s": 0.024149361001036596,
+          "source": "10893612096",
+          "target": "62519678"
+        },
+        {
+          "cached_wall_s": 0.027762204997998197,
+          "constant_s": 629.6191967955333,
+          "distance_m": 7457.156395752848,
+          "edges": 262,
+          "node_stop_same_path_s": 1970.1743021252619,
+          "reference_wall_s": 0.07720885399612598,
+          "source": "62523905",
+          "target": "5856996372"
+        },
+        {
+          "cached_wall_s": 0.018428761999530252,
+          "constant_s": 435.19831216077057,
+          "distance_m": 6406.782962600541,
+          "edges": 255,
+          "node_stop_same_path_s": 1760.2949558185878,
+          "reference_wall_s": 0.04405753399623791,
+          "source": "3466087417",
+          "target": "3967408379"
+        },
+        {
+          "cached_wall_s": 0.03549598900281126,
+          "constant_s": 678.3628458034456,
+          "distance_m": 9978.303575903277,
+          "edges": 349,
+          "node_stop_same_path_s": 2606.9437937512903,
+          "reference_wall_s": 0.08741833699605195,
+          "source": "4721318547",
+          "target": "62492522"
+        },
+        {
+          "cached_wall_s": 0.018574594003439415,
+          "constant_s": 530.5981456417607,
+          "distance_m": 6976.240594424783,
+          "edges": 258,
+          "node_stop_same_path_s": 1896.6930842337786,
+          "reference_wall_s": 0.04972266699769534,
+          "source": "5284323689",
+          "target": "4936161207"
+        },
+        {
+          "cached_wall_s": 0.008928347000619397,
+          "constant_s": 347.5344585492088,
+          "distance_m": 4193.327001144874,
+          "edges": 198,
+          "node_stop_same_path_s": 1283.082277488705,
+          "reference_wall_s": 0.022624948003794998,
+          "source": "4078353523",
+          "target": "9283849415"
+        },
+        {
+          "cached_wall_s": 0.01660602600168204,
+          "constant_s": 402.9580880375268,
+          "distance_m": 5293.994331426642,
+          "edges": 175,
+          "node_stop_same_path_s": 1304.683741645532,
+          "reference_wall_s": 0.04171795499860309,
+          "source": "8253353858",
+          "target": "3040139152"
+        }
+      ],
+      "reference_wall_s": 0.6508262469942565
+    },
+    "chicago": {
+      "cached_wall_s": 0.22153549498762004,
+      "exact_matches": 16,
+      "median_node_stop_time_ratio": 2.081383595732638,
+      "pairs": 16,
+      "records": [
+        {
+          "cached_wall_s": 0.02165249099925859,
+          "constant_s": 639.8643395969793,
+          "distance_m": 4469.0643243010945,
+          "edges": 207,
+          "node_stop_same_path_s": 1365.9808001895012,
+          "reference_wall_s": 0.04594265300693223,
+          "source": "11114752168",
+          "target": "9768224745"
+        },
+        {
+          "cached_wall_s": 0.017450952000217512,
+          "constant_s": 551.4838443915772,
+          "distance_m": 3815.9958766487957,
+          "edges": 156,
+          "node_stop_same_path_s": 1129.5856924524603,
+          "reference_wall_s": 0.041889309002726804,
+          "source": "10925578824",
+          "target": "2294317428"
+        },
+        {
+          "cached_wall_s": 0.018252926995046437,
+          "constant_s": 471.64227935881985,
+          "distance_m": 4211.784949197642,
+          "edges": 180,
+          "node_stop_same_path_s": 1205.9109890966977,
+          "reference_wall_s": 0.038688259999617,
+          "source": "5114435043",
+          "target": "1619646408"
+        },
+        {
+          "cached_wall_s": 0.007554026000434533,
+          "constant_s": 328.2462338274196,
+          "distance_m": 2940.8081583533435,
+          "edges": 122,
+          "node_stop_same_path_s": 843.1953401306375,
+          "reference_wall_s": 0.016483336003147997,
+          "source": "6061506190",
+          "target": "9419241958"
+        },
+        {
+          "cached_wall_s": 0.020248537002771627,
+          "constant_s": 590.4166152599845,
+          "distance_m": 4166.883786686126,
+          "edges": 208,
+          "node_stop_same_path_s": 1316.4113770931956,
+          "reference_wall_s": 0.04331663799530361,
+          "source": "11905449499",
+          "target": "9768224745"
+        },
+        {
+          "cached_wall_s": 0.01809947100264253,
+          "constant_s": 550.6893599538798,
+          "distance_m": 3448.243414246337,
+          "edges": 157,
+          "node_stop_same_path_s": 1074.7301882196314,
+          "reference_wall_s": 0.04020580200449331,
+          "source": "9768224745",
+          "target": "4499068774"
+        },
+        {
+          "cached_wall_s": 0.01257428099779645,
+          "constant_s": 497.9696503386457,
+          "distance_m": 4164.872692692058,
+          "edges": 156,
+          "node_stop_same_path_s": 1168.2804530426424,
+          "reference_wall_s": 0.02657060100318631,
+          "source": "1619646408",
+          "target": "5844798440"
+        },
+        {
+          "cached_wall_s": 0.01006500000221422,
+          "constant_s": 427.8181078605984,
+          "distance_m": 3195.860071617179,
+          "edges": 125,
+          "node_stop_same_path_s": 880.2977410028278,
+          "reference_wall_s": 0.021319128994946368,
+          "source": "736918063",
+          "target": "6637892292"
+        },
+        {
+          "cached_wall_s": 0.024167329996998888,
+          "constant_s": 936.077405304009,
+          "distance_m": 5804.710785681814,
+          "edges": 218,
+          "node_stop_same_path_s": 1653.1800971957116,
+          "reference_wall_s": 0.05395520800084341,
+          "source": "9768224745",
+          "target": "261223218"
+        },
+        {
+          "cached_wall_s": 0.011865672997373622,
+          "constant_s": 414.58335817479974,
+          "distance_m": 2533.564966623776,
+          "edges": 109,
+          "node_stop_same_path_s": 763.614265691781,
+          "reference_wall_s": 0.024253654999483842,
+          "source": "10925578824",
+          "target": "9768224745"
+        },
+        {
+          "cached_wall_s": 0.011174464998475742,
+          "constant_s": 383.02031808448163,
+          "distance_m": 2541.1079532678673,
+          "edges": 133,
+          "node_stop_same_path_s": 832.9101560122184,
+          "reference_wall_s": 0.024219603998062667,
+          "source": "10925578824",
+          "target": "11905449499"
+        },
+        {
+          "cached_wall_s": 0.0037243529950501397,
+          "constant_s": 278.90139887570194,
+          "distance_m": 1704.3974375737341,
+          "edges": 79,
+          "node_stop_same_path_s": 532.6803502985216,
+          "reference_wall_s": 0.00847007500124164,
+          "source": "736932535",
+          "target": "10149035463"
+        },
+        {
+          "cached_wall_s": 0.0058330410029157065,
+          "constant_s": 327.95090908428693,
+          "distance_m": 2088.7779713007562,
+          "edges": 97,
+          "node_stop_same_path_s": 656.0276353996095,
+          "reference_wall_s": 0.013062726000498515,
+          "source": "11905449499",
+          "target": "5844798440"
+        },
+        {
+          "cached_wall_s": 0.017477490000601392,
+          "constant_s": 527.8193080085927,
+          "distance_m": 7128.6901842384395,
+          "edges": 194,
+          "node_stop_same_path_s": 1664.3969982115952,
+          "reference_wall_s": 0.036453609995078295,
+          "source": "10220109808",
+          "target": "1315365936"
+        },
+        {
+          "cached_wall_s": 0.0038113240007078275,
+          "constant_s": 236.35562475800037,
+          "distance_m": 1573.624566457732,
+          "edges": 76,
+          "node_stop_same_path_s": 497.55749812826,
+          "reference_wall_s": 0.009236812002200168,
+          "source": "10925578824",
+          "target": "5114435043"
+        },
+        {
+          "cached_wall_s": 0.017584133995114826,
+          "constant_s": 552.542531028259,
+          "distance_m": 3653.2637833968747,
+          "edges": 158,
+          "node_stop_same_path_s": 1098.3198016873757,
+          "reference_wall_s": 0.03958681599760894,
+          "source": "9768224745",
+          "target": "10900083086"
+        }
+      ],
+      "reference_wall_s": 0.4836542340053711
+    }
+  },
+  "status": "development_inputs_only",
+  "windows": {
+    "2024-06-12": {
+      "bins": [
+        {
+          "input_rows": 703,
+          "mapped_rows": 689,
+          "same_node": 14
+        },
+        {
+          "input_rows": 767,
+          "mapped_rows": 748,
+          "same_node": 19
+        },
+        {
+          "input_rows": 760,
+          "mapped_rows": 741,
+          "same_node": 19
+        },
+        {
+          "input_rows": 750,
+          "mapped_rows": 730,
+          "same_node": 20
+        }
+      ],
+      "candidate_size": 1000,
+      "mapped_total": 2908,
+      "sufficient_for_candidate": true
+    },
+    "2024-06-13": {
+      "bins": [
+        {
+          "input_rows": 735,
+          "mapped_rows": 720,
+          "same_node": 15
+        },
+        {
+          "input_rows": 764,
+          "mapped_rows": 748,
+          "same_node": 16
+        },
+        {
+          "input_rows": 785,
+          "mapped_rows": 769,
+          "same_node": 16
+        },
+        {
+          "input_rows": 894,
+          "mapped_rows": 876,
+          "same_node": 18
+        }
+      ],
+      "candidate_size": 1000,
+      "mapped_total": 3113,
+      "sufficient_for_candidate": true
+    }
+  }
+}

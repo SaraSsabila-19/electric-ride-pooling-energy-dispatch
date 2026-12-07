@@ -1,0 +1,1 @@
+Original manifests are retained byte-for-byte. Their file inventories refer to the FULL original evidence archives and include files deliberately omitted from this compact Git release. Use evidence_archives.json to verify external archive identities. SHA256SUMS.txt covers the compact tree itself. No frozen source is altered.

@@ -1,0 +1,94 @@
+{
+  "arms": [
+    "T0",
+    "E-oracle",
+    "E-physics",
+    "R-physics",
+    "E-learned",
+    "R-learned",
+    "E-sigma100",
+    "R-sigma100",
+    "E-sigma300",
+    "R-sigma300"
+  ],
+  "cap_s": 900,
+  "confirmatory_authorized": false,
+  "freeze_manifest": "616983c5b9e7c02467fd3d2040b731ce27638af6370dda32bcf758080a071fed",
+  "model_sha256": "9f3a95d8be49d953efbf8f162de2f2a8b2e3e2ad30db257d0d0093209f5d3a97",
+  "networks": {
+    "ann_arbor": "cc85b9cc39b8519a9ea72826d9037d07fe4982abee4245ed1b4796e3078759c8",
+    "chicago": "dbf722a3b87d5268b80ca4115504255cdade7dbf983b6977970ca958ec738c4e"
+  },
+  "seeds": [
+    320001,
+    320002,
+    320003,
+    320004,
+    320005,
+    320006,
+    320007,
+    320008,
+    320009,
+    320010,
+    320011,
+    320012,
+    320013,
+    320014,
+    320015,
+    320016,
+    320017,
+    320018,
+    320019,
+    320020,
+    320021,
+    320022,
+    320023,
+    320024,
+    320025,
+    320026,
+    320027,
+    320028,
+    320029,
+    320030
+  ],
+  "source": {
+    "docs/STUDY2_STAGE25B.md": "ead209341c0931b5db223b9feb319533468e0e6d1db64cbb2640c62d2d9f6ae8",
+    "scripts/study2_stage25b.py": "2c48e2c08ab57ad4094d062967b89a5c582629858f7e7f361b89d0ab7b9579c1",
+    "scripts/test_study2_stage25b.py": "2e8fc2644f9ab12c3d157837d7896cd70178808c25fba29d43edfd2ca0d7f04b"
+  },
+  "stage25a_design": "604e227c86e1c3f40b7687b175bc2b1b9f9bb0efb32b97d8973b8a61cf543c7c",
+  "stage25a_manifest": "6c829723ab993f5afbf07a507c41c317af2ed96578e23a2e19dcb41c23b92cb6",
+  "stage25a_source": {
+    "docs/STUDY2_PROTOCOL_DRAFT.md": "e0cbc954a582449ab816030ff99e4fd5158cf8bf202682fe9c8e934d51fc5a16",
+    "scripts/study2_dev.py": "eb128bb3978f90569b0cd2d83111ce193f334d7f2255e57a59d72484e514028f",
+    "scripts/study2_dispatch.py": "3da2d39e7d691c540f22a9d6823aa0007b54bbd97e65d9d4358585495c4a6007",
+    "scripts/study2_shadow.py": "2fae5a5ef1bf4206e88b2e0353fd1c8776f98ba65000bc09f9172248369f7d68",
+    "scripts/test_study2_shadow.py": "b237f5acd2742dac4b3605d32fd56dc9e82c3e63686686c2b521f3aa997b8448"
+  },
+  "status": "DEVELOPMENT_ONLY",
+  "study1": {
+    "results/step22/main": "39db14fcea1e55685becc7ece581fdcce87f2130745d28d6e8496967d10850e9",
+    "results/step24/amendment_A1_v1": "d4fa4673935af7ebaef81fca85e1bea2f458427b9f5c8ddfb08ffb43316b91ec",
+    "results/step24/amendments_A2_A5_v1": "498eb30405ce2270e8506f3e919cf8b904f53423e1c4eaf06004adf65436c9f0"
+  },
+  "versions": {
+    "networkx": "3.6.1",
+    "numpy": "2.4.6",
+    "python": "3.14.4",
+    "scipy": "1.17.1"
+  },
+  "weights": {
+    "ann_arbor": {
+      "learned": 0.6531692987203819,
+      "physics": 0.9526113058430089,
+      "sigma100": 0.9378509627358392,
+      "sigma300": 0.6477558722528745
+    },
+    "chicago": {
+      "learned": 0.5764819142071629,
+      "physics": 1.0,
+      "sigma100": 0.8795523762912215,
+      "sigma300": 0.45058308888534954
+    }
+  }
+}

@@ -1,0 +1,77 @@
+Local reconstruction of frozen source and tests. Real Chicago/Ann Arbor inputs are not included in compact evidence, so real-network replay is a launch gate.
+
+test_agreement (__main__.ShadowTests.test_agreement) ... ok
+test_centered (__main__.ShadowTests.test_centered) ... ok
+test_clip (__main__.ShadowTests.test_clip) ... ok
+test_no_global_patch (__main__.ShadowTests.test_no_global_patch) ... ok
+test_objective_scaling (__main__.ShadowTests.test_objective_scaling) ... ok
+test_seed_isolation (__main__.ShadowTests.test_seed_isolation) ... ok
+test_shadow_regret_and_zero_weight (__main__.ShadowTests.test_shadow_regret_and_zero_weight) ... ok
+test_synthetic_exact (__main__.ShadowTests.test_synthetic_exact) ... ok
+test_zero (__main__.ShadowTests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.026s
+
+OK
+
+
+ENERGY DECOMPOSITION
+------------------------------
+Rolling work: 147.8636775 J
+Aerodynamic start work: 23.408437499999998 J
+Aerodynamic mean work: 24.121224421875002 J
+Aerodynamic sampling difference: 0.7127869218750043 J
+Translational kinetic energy: 628.0312500000018 J
+Additional rotational energy: 125.60625000000034 J
+Frozen wheel work: 924.909615 J
+New wheel work: 925.6224019218772 J
+Observed difference: -0.7127869218771821 J
+Expected difference: -0.7127869218750043 J
+
+BATTERY ENERGY DECOMPOSITION
+Rotational contribution: 0.03876736111111122 Wh
+Aerodynamic sampling contribution: 0.00021999596354166799 Wh
+Net difference: -0.00021999596354234014 Wh
+SOC unchanged: True
+
+ACCELERATION REFERENCE
+Starting speed: 5.0 m/s
+Final speed: 5.15 m/s
+Acceleration: 0.5 m/s2
+Distance: 1.5225 m
+Frozen traction: 0.2854659305555556 Wh
+New traction: 0.2856859265190979 Wh
+Frozen total: 0.28963259722222223 Wh
+New total: 0.28985259318576456 Wh
+Traction difference: -0.00021999596354166799 Wh
+
+BRAKING REFERENCE
+Starting speed: 5.0 m/s
+Final speed: 4.55 m/s
+Deceleration: -1.5 m/s2
+Distance: 1.4325 m
+Frozen wheel force: -1372.506 N
+New wheel work: -1968.0078668906262 J
+Frozen total: 0.004166666666666667 Wh
+New total: 0.004166666666666667 Wh
+Regenerative energy: 0.0 Wh
+
+FROZEN REFERENCE RESULTS
+Rolling force: 97.119 N
+Aerodynamic force: 61.5 N
+Total resistance: 158.619 N
+Frozen traction: 48.95648148148148 Wh
+New traction: 48.95648148148148 Wh
+Frozen auxiliary: 1.3888888888888888 Wh
+New auxiliary: 1.3888888888888888 Wh
+Frozen total: 50.34537037037037 Wh
+New total: 50.34537037037037 Wh
+Absolute difference: 0.0 Wh
+time_ride completed 24 rejected 0 battery Wh 4747.774
+energy_learned completed 24 rejected 0 battery Wh 4747.774
+energy_oracle completed 24 rejected 0 battery Wh 4747.774
+----------------------------------------------------------------------
+Ran 338 tests in 5.022s
+
+OK

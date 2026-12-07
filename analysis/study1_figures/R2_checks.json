@@ -1,0 +1,39 @@
+{
+  "archive_sha256": "d2f7640e90d8eb67fac162cd4c801e3f158fbb7bd43716e19cb482dfe8d41fe5",
+  "archive_files_verified": 5483,
+  "unique_runs": 13992,
+  "grade_and_regeneration_difference_pp": {
+    "n": 360,
+    "estimate_and_95ci": [
+      0.007030577742451167,
+      -0.13702480700582273,
+      0.15108596249072506
+    ]
+  },
+  "pooling_rates": {
+    "chicago_flat_off": {
+      "time_ride": 0.4261452395933575,
+      "time_only": 0.6854227375244614
+    },
+    "chicago_on": {
+      "time_ride": 0.4261452395933575,
+      "time_only": 0.6854227375244614
+    },
+    "ann_arbor_on": {
+      "time_ride": 0.36664346452357877,
+      "time_only": 0.6220322301925538
+    }
+  },
+  "low_soc_ni": {
+    "chicago_low_soc": {
+      "time_ride_implied": true,
+      "energy_oracle": true,
+      "energy_learned": true
+    },
+    "ann_arbor_low_soc": {
+      "time_ride_implied": true,
+      "energy_oracle": true,
+      "energy_learned": true
+    }
+  }
+}

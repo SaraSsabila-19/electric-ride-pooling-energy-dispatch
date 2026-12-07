@@ -1,0 +1,2 @@
+2026-12-04: User approval in project conversation: "Approve the proposed 360-seed, 1 percentage-point design. Prepare the final protocol freeze."
+This records approval of sample size and target effect, not a claim of external preregistration or explicit approval of every implementation detail. The protocol documents additional prespecified implementation and analysis choices.

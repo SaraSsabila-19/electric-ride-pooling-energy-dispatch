@@ -1,0 +1,114 @@
+25B uploaded archive audit:
+chicago P1 2.3538 2.6176 0.999996 0.995725
+chicago P2 1.86 2.6693 0.999993 0.994225
+chicago P3 -1.5266 3.4316 0.998682 0.944902
+chicago P4 1.4552 1.7948 1.0 1.0
+ann_arbor P1 0.8017 2.905 0.999916 0.982085
+ann_arbor P2 -0.7179 2.6937 0.99999 0.993394
+ann_arbor P3 -3.4358 3.9724 0.988025 0.850806
+ann_arbor P4 -0.0902 1.9974 1.0 0.999991
+verified 540 replays 18 size 1534322 410513.5962962963 median 334232.5 max power diff 3.790412428372747e-12
+25C unit tests:
+test_freeze_no_run (__main__.Tests.test_freeze_no_run) ... STUDY2 25C FROZEN — 360 SEEDS; 7200 JOBS; ZERO CONFIRMATORY RUNS
+PROTOCOL SHA256 f5634a69e68071f632761ff23f9db55f1fb6ef64a1c505f2084cb6156015276f FREEZE MANIFEST SHA256 a08b397b00030c562de528e4c2393f028d94d67a3a33736e4458c442fe4bc72d
+ok
+test_grid (__main__.Tests.test_grid) ... ok
+test_missing_constant (__main__.Tests.test_missing_constant) ... ok
+test_primary (__main__.Tests.test_primary) ... ok
+test_reject_approval (__main__.Tests.test_reject_approval) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.045s
+
+OK
+25B unit tests:
+test_checkpoint_tamper (__main__.Tests.test_checkpoint_tamper) ... ok
+test_config (__main__.Tests.test_config) ... ok
+test_exact_all_arms (__main__.Tests.test_exact_all_arms) ... ok
+test_grid (__main__.Tests.test_grid) ... ok
+test_power (__main__.Tests.test_power) ... ok
+test_power_report (__main__.Tests.test_power_report) ... ok
+test_weights (__main__.Tests.test_weights) ... ok
+test_zero_weight (__main__.Tests.test_zero_weight) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.936s
+
+OK
+25A unit tests:
+test_agreement (__main__.ShadowTests.test_agreement) ... ok
+test_centered (__main__.ShadowTests.test_centered) ... ok
+test_clip (__main__.ShadowTests.test_clip) ... ok
+test_no_global_patch (__main__.ShadowTests.test_no_global_patch) ... ok
+test_objective_scaling (__main__.ShadowTests.test_objective_scaling) ... ok
+test_seed_isolation (__main__.ShadowTests.test_seed_isolation) ... ok
+test_shadow_regret_and_zero_weight (__main__.ShadowTests.test_shadow_regret_and_zero_weight) ... ok
+test_synthetic_exact (__main__.ShadowTests.test_synthetic_exact) ... ok
+test_zero (__main__.ShadowTests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.023s
+
+OK
+Original regression suite:
+
+ENERGY DECOMPOSITION
+------------------------------
+Rolling work: 147.8636775 J
+Aerodynamic start work: 23.408437499999998 J
+Aerodynamic mean work: 24.121224421875002 J
+Aerodynamic sampling difference: 0.7127869218750043 J
+Translational kinetic energy: 628.0312500000018 J
+Additional rotational energy: 125.60625000000034 J
+Frozen wheel work: 924.909615 J
+New wheel work: 925.6224019218772 J
+Observed difference: -0.7127869218771821 J
+Expected difference: -0.7127869218750043 J
+
+BATTERY ENERGY DECOMPOSITION
+Rotational contribution: 0.03876736111111122 Wh
+Aerodynamic sampling contribution: 0.00021999596354166799 Wh
+Net difference: -0.00021999596354234014 Wh
+SOC unchanged: True
+
+ACCELERATION REFERENCE
+Starting speed: 5.0 m/s
+Final speed: 5.15 m/s
+Acceleration: 0.5 m/s2
+Distance: 1.5225 m
+Frozen traction: 0.2854659305555556 Wh
+New traction: 0.2856859265190979 Wh
+Frozen total: 0.28963259722222223 Wh
+New total: 0.28985259318576456 Wh
+Traction difference: -0.00021999596354166799 Wh
+
+BRAKING REFERENCE
+Starting speed: 5.0 m/s
+Final speed: 4.55 m/s
+Deceleration: -1.5 m/s2
+Distance: 1.4325 m
+Frozen wheel force: -1372.506 N
+New wheel work: -1968.0078668906262 J
+Frozen total: 0.004166666666666667 Wh
+New total: 0.004166666666666667 Wh
+Regenerative energy: 0.0 Wh
+
+FROZEN REFERENCE RESULTS
+Rolling force: 97.119 N
+Aerodynamic force: 61.5 N
+Total resistance: 158.619 N
+Frozen traction: 48.95648148148148 Wh
+New traction: 48.95648148148148 Wh
+Frozen auxiliary: 1.3888888888888888 Wh
+New auxiliary: 1.3888888888888888 Wh
+Frozen total: 50.34537037037037 Wh
+New total: 50.34537037037037 Wh
+Absolute difference: 0.0 Wh
+time_ride completed 24 rejected 0 battery Wh 4747.774
+energy_learned completed 24 rejected 0 battery Wh 4747.774
+energy_oracle completed 24 rejected 0 battery Wh 4747.774
+----------------------------------------------------------------------
+Ran 338 tests in 5.013s
+
+OK
+25C local preflight: real development manifests, proposal and source verified; unavailable original raw input lineage and target environment mocked only for this test. Real-machine preflight mandatory.

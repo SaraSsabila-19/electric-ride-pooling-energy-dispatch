@@ -1,0 +1,10 @@
+{
+  "partition_report.json": {
+    "sha256": "8ee7fe7005288aadb40faee672ba315a590762b28571b91a2903cf9da0109bda",
+    "bytes": 3504
+  },
+  "trip_partitions.csv": {
+    "sha256": "160e956795167dc9df61467a4815f53ef912156f30daa59c6aeabf5426767542",
+    "bytes": 25342
+  }
+}

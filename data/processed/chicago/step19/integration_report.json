@@ -1,0 +1,60 @@
+{
+  "bbox": [
+    41.86,
+    -87.66,
+    41.93,
+    -87.6
+  ],
+  "demand": {
+    "input_rows": 703,
+    "mapped_rows": 689,
+    "same_node": 14
+  },
+  "limitations": [
+    "OSM road graph not turn-restriction or traffic calibrated; constant speed engineering mode only",
+    "DEM is bare earth, not measured road deck; bridge/tunnel-adjacent grades unknown, extreme slopes masked",
+    "Centroid OD and uniform modeled arrivals, selected downtown timestamp and sample not representative citywide demand",
+    "Two hypothetical chargers, no queue or real station claim",
+    "Flat counterfactual is same topology, not an independent second network",
+    "No empirical residual injection; learned support measured on fixed directed edges, not accuracy"
+  ],
+  "missing_elevation_reasons": {
+    "bridge_tunnel_adjacent": 1709,
+    "implausible_slope_endpoints": 67
+  },
+  "model_sha256": "9f3a95d8be49d953efbf8f162de2f2a8b2e3e2ad30db257d0d0093209f5d3a97",
+  "network": {
+    "default_speed_edges": 33190,
+    "directed_length_km": 851.0871718470066,
+    "edges": 34761,
+    "grade_known_edges": 31992,
+    "grade_missing_length_fraction": 0.08797646628484379,
+    "grade_percentiles": [
+      -0.22745583713682277,
+      -0.017886776944626266,
+      2.0535568796597756e-05,
+      0.01816018326914618,
+      0.22745583713682277
+    ],
+    "nodes": 19648
+  },
+  "osm_before_scc": {
+    "edges": 36281,
+    "nodes": 20953
+  },
+  "osm_snapshot_requested": "2024-06-12T22:00:00Z",
+  "osm_way_audit": {
+    "ways_excluded": 2112,
+    "ways_seen": 8315
+  },
+  "sample_n": 24,
+  "seed": 1901,
+  "status": "bounded_engineering_integration_only",
+  "timestamp": "2024-06-12T17:00:00.000",
+  "versions": {
+    "networkx": "3.6.1",
+    "numpy": "2.4.6",
+    "python": "3.14.4",
+    "tifffile": "2026.5.15"
+  }
+}

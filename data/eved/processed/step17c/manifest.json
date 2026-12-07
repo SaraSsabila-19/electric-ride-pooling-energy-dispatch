@@ -1,0 +1,26 @@
+{
+  "bev_samples.csv.gz": {
+    "sha256": "ae7654f6ba401d5dba489560232d9b41708bac0bebd22725755e00098cd201a6",
+    "bytes": 12375543
+  },
+  "intervals.csv.gz": {
+    "sha256": "9b5e2fbc335f17bf2af6bd351817ed58302401085fe7ac28af1fd21bcc267195",
+    "bytes": 17862817
+  },
+  "quality_report.json": {
+    "sha256": "319c94180cff043cbd6a73bfee439959c880ec9926ec9d7bba1bf3dfcda063fa",
+    "bytes": 5117
+  },
+  "schema_report.json": {
+    "sha256": "0f3fbfaf98f1b6e2ef76f1e9303538699dabf0ab509ef92375edf1b1087df022",
+    "bytes": 68253
+  },
+  "source_energy_notebook_code.txt": {
+    "sha256": "0e0b2395b6b23a3df6a02f34dccb9c08bdfd4529df3378ce5c225ea5961fef48",
+    "bytes": 8677
+  },
+  "trip_quality.csv": {
+    "sha256": "1f1f106e283f3f2bd49a1975604df80a2a3170eb63fd499ce7a50e58486f0d97",
+    "bytes": 231221
+  }
+}

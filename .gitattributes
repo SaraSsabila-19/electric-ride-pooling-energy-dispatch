@@ -1,0 +1,2 @@
+# Keep exact source and evidence bytes; frozen hashes are byte-sensitive.
+* -text

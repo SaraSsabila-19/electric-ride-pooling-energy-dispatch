@@ -1,0 +1,2266 @@
+{
+  "authorization_for_main_campaign": false,
+  "calibration": {
+    "application_changed": 133,
+    "application_completed_runs": 30,
+    "application_eligible": 143,
+    "application_rate": 0.9300699300699301,
+    "changed": 41,
+    "eligible": 45,
+    "probability": 0.9111111111111111,
+    "seeds": [
+      22001,
+      22002,
+      22003,
+      22004,
+      22005,
+      22006,
+      22007,
+      22008,
+      22009,
+      22010
+    ]
+  },
+  "comparisons": {
+    "ann_arbor_off": {
+      "energy_oracle": {
+        "common_completed_count": {
+          "ci95": [
+            78.14119777498053,
+            79.3921355583528
+          ],
+          "mean": 78.76666666666667,
+          "n": 30,
+          "sd": 1.6750364552560582
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            -1.0700210394701146,
+            0.32002103947011346
+          ],
+          "mean": -0.3750000000000006,
+          "n": 30,
+          "sd": 1.861300527903115
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            -0.9524065698273568,
+            0.20240656982735572
+          ],
+          "mean": -0.37500000000000056,
+          "n": 30,
+          "sd": 1.861300527903115
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 76,
+          "2": 12,
+          "5": 2
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            1.2075608106000837,
+            3.975711539746121
+          ],
+          "mean": 2.5916361751731025,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 669,
+          "sd": 3.7066219012614967
+        },
+        "pooled_rate_arm_mean": 0.5808954429240903,
+        "pooled_rate_base_mean": 0.37304474752259564,
+        "power_n": 669,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            28.034505642047407,
+            41.33886298924341
+          ],
+          "mean": 34.68668431564541,
+          "n": 30,
+          "sd": 17.814861671401555
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            1.3465197814965864,
+            4.528768249402109
+          ],
+          "mean": 2.9376440154493477,
+          "n": 30,
+          "sd": 4.26110895703764
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            -34.92072379642411,
+            -11.533228846290644
+          ],
+          "mean": -23.226976321357377,
+          "n": 30,
+          "sd": 31.316430888339095
+        }
+      }
+    },
+    "ann_arbor_on": {
+      "energy_learned": {
+        "common_completed_count": {
+          "ci95": [
+            78.26184796672977,
+            79.53815203327024
+          ],
+          "mean": 78.9,
+          "n": 30,
+          "sd": 1.7090025322311297
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            -0.9816250505203147,
+            0.39829171718698053
+          ],
+          "mean": -0.2916666666666671,
+          "n": 30,
+          "sd": 1.847742487158471
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            -0.8648673053815641,
+            0.2815339720482299
+          ],
+          "mean": -0.29166666666666713,
+          "n": 30,
+          "sd": 1.847742487158471
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 59,
+          "2": 11,
+          "5": 2
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            1.8655687919803432,
+            4.520269604892129
+          ],
+          "mean": 3.192919198436236,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 616,
+          "sd": 3.554709673440042
+        },
+        "pooled_rate_arm_mean": 0.5923881320591847,
+        "pooled_rate_base_mean": 0.37304474752259564,
+        "power_n": 616,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            26.83970979289547,
+            39.653750146273815
+          ],
+          "mean": 33.24672996958464,
+          "n": 30,
+          "sd": 17.15831515870284
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            1.9719777705162165,
+            4.954760475615306
+          ],
+          "mean": 3.463369123065761,
+          "n": 30,
+          "sd": 3.9940193953365526
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            -44.88251939819304,
+            -23.004302373518943
+          ],
+          "mean": -33.94341088585599,
+          "n": 30,
+          "sd": 29.295470629674263
+        }
+      },
+      "energy_oracle": {
+        "common_completed_count": {
+          "ci95": [
+            78.559772363491,
+            79.64022763650898
+          ],
+          "mean": 79.1,
+          "n": 30,
+          "sd": 1.4467561813504934
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            -0.45449037466237296,
+            0.7044903746623721
+          ],
+          "mean": 0.12499999999999954,
+          "n": 30,
+          "sd": 1.5519037252400012
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            -0.35642650434995676,
+            0.6064265043499558
+          ],
+          "mean": 0.12499999999999954,
+          "n": 30,
+          "sd": 1.5519037252400012
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 27,
+          "2": 6,
+          "5": 1
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            1.0146362391849175,
+            4.209779055285469
+          ],
+          "mean": 2.612207647235193,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 891,
+          "sd": 4.278374806371259
+        },
+        "pooled_rate_arm_mean": 0.5783760683760684,
+        "pooled_rate_base_mean": 0.37304474752259564,
+        "power_n": 891,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            30.831817254987456,
+            42.94817891194458
+          ],
+          "mean": 36.88999808346602,
+          "n": 30,
+          "sd": 16.22410622673611
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            1.005708555116374,
+            3.9836314572696048
+          ],
+          "mean": 2.4946700061929894,
+          "n": 30,
+          "sd": 3.987511999678771
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            -26.600614686112838,
+            -9.087490203432136
+          ],
+          "mean": -17.844052444772487,
+          "n": 30,
+          "sd": 23.450504368686985
+        }
+      },
+      "energy_physics": {
+        "common_completed_count": {
+          "ci95": [
+            78.60263682744554,
+            79.7306965058878
+          ],
+          "mean": 79.16666666666667,
+          "n": 30,
+          "sd": 1.5104996509110153
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            -0.49938544126335216,
+            0.5827187745966852
+          ],
+          "mean": 0.041666666666666505,
+          "n": 30,
+          "sd": 1.4489641563671547
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            -0.4078262608796888,
+            0.49115959421302186
+          ],
+          "mean": 0.041666666666666505,
+          "n": 30,
+          "sd": 1.4489641563671545
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 20,
+          "2": 5,
+          "5": 1
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            1.5612135197115933,
+            4.212157426566028
+          ],
+          "mean": 2.8866854731388107,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 614,
+          "sd": 3.5496790838386385
+        },
+        "pooled_rate_arm_mean": 0.5799927897071468,
+        "pooled_rate_base_mean": 0.37304474752259564,
+        "power_n": 614,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            26.8782516021872,
+            38.586902327238654
+          ],
+          "mean": 32.732576964712926,
+          "n": 30,
+          "sd": 15.678171262402904
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            1.3275988273382484,
+            4.323063663349535
+          ],
+          "mean": 2.8253312453438917,
+          "n": 30,
+          "sd": 4.011001080509571
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            -39.18618463468777,
+            -15.398636390133957
+          ],
+          "mean": -27.292410512410864,
+          "n": 30,
+          "sd": 31.852112087761256
+        }
+      },
+      "error_100": {
+        "common_completed_count": {
+          "ci95": [
+            78.42820953554931,
+            79.57179046445069
+          ],
+          "mean": 79.0,
+          "n": 30,
+          "sd": 1.5312829869775528
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            -0.5036706586859393,
+            0.6703373253526054
+          ],
+          "mean": 0.08333333333333301,
+          "n": 30,
+          "sd": 1.572025562074641
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            -0.40433530151147906,
+            0.5710019681781451
+          ],
+          "mean": 0.08333333333333302,
+          "n": 30,
+          "sd": 1.572025562074641
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 26,
+          "2": 6,
+          "5": 1
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            1.005651087756959,
+            3.8980506057219753
+          ],
+          "mean": 2.4518508467394673,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 731,
+          "sd": 3.8729940850420084
+        },
+        "pooled_rate_arm_mean": 0.5697195174726821,
+        "pooled_rate_base_mean": 0.37304474752259564,
+        "power_n": 731,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            29.2893295093478,
+            42.806142578464424
+          ],
+          "mean": 36.04773604390611,
+          "n": 30,
+          "sd": 18.099345107808304
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            1.0337117670135703,
+            3.712433189100998
+          ],
+          "mean": 2.373072478057284,
+          "n": 30,
+          "sd": 3.5868738598460124
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            -25.74220071635546,
+            -5.92699898875458
+          ],
+          "mean": -15.83459985255502,
+          "n": 30,
+          "sd": 26.533042412794583
+        }
+      },
+      "error_1000": {
+        "common_completed_count": {
+          "ci95": [
+            76.90446930688222,
+            78.69553069311777
+          ],
+          "mean": 77.8,
+          "n": 30,
+          "sd": 2.3982752423212466
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            -2.690949811845926,
+            -0.30905018815407326
+          ],
+          "mean": -1.4999999999999996,
+          "n": 30,
+          "sd": 3.1894221722913136
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            -2.4894121280397026,
+            -0.5105878719602971
+          ],
+          "mean": -1.4999999999999998,
+          "n": 30,
+          "sd": 3.189422172291314
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": null,
+          "2": 349,
+          "5": 8
+        },
+        "illustrative_tost_1pp_pass": false,
+        "per_completed_saving_pp": {
+          "ci95": [
+            -11.780351183825637,
+            -7.685022316635499
+          ],
+          "mean": -9.732686750230569,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 1461,
+          "sd": 5.483746066341668
+        },
+        "pooled_rate_arm_mean": 0.6025515426461463,
+        "pooled_rate_base_mean": 0.37304474752259564,
+        "power_n": 1461,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            59.76917655549461,
+            73.72130229090537
+          ],
+          "mean": 66.74523942319999,
+          "n": 30,
+          "sd": 18.682239473275228
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            -9.836522102163638,
+            -6.198970686940818
+          ],
+          "mean": -8.017746394552228,
+          "n": 30,
+          "sd": 4.870770800399701
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            65.42848686244557,
+            93.94841291675687
+          ],
+          "mean": 79.68844988960122,
+          "n": 30,
+          "sd": 38.18888235463988
+        }
+      },
+      "error_300": {
+        "common_completed_count": {
+          "ci95": [
+            78.11040797458283,
+            79.28959202541718
+          ],
+          "mean": 78.7,
+          "n": 30,
+          "sd": 1.5789564428051401
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            -0.9547766698585372,
+            0.5381100031918697
+          ],
+          "mean": -0.20833333333333368,
+          "n": 30,
+          "sd": 1.9990119685921623
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            -0.8284602964567828,
+            0.41179362979011536
+          ],
+          "mean": -0.2083333333333337,
+          "n": 30,
+          "sd": 1.9990119685921623
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 55,
+          "2": 11,
+          "5": 2
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            -2.0043994460187817,
+            0.7205300050866909
+          ],
+          "mean": -0.6419347204660454,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 649,
+          "sd": 3.648747547058576
+        },
+        "pooled_rate_arm_mean": 0.5786311262577086,
+        "pooled_rate_base_mean": 0.37304474752259564,
+        "power_n": 649,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            43.04112063843726,
+            53.61412569447809
+          ],
+          "mean": 48.32762316645768,
+          "n": 30,
+          "sd": 14.157513783564614
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            -1.9769318405542542,
+            1.0704826394492661
+          ],
+          "mean": -0.4532246005524939,
+          "n": 30,
+          "sd": 4.0805629313715555
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            -6.704795021506922,
+            16.059150720413903
+          ],
+          "mean": 4.67717784945349,
+          "n": 30,
+          "sd": 30.481483164091344
+        }
+      }
+    },
+    "chicago_flat_off": {
+      "energy_oracle": {
+        "common_completed_count": {
+          "ci95": [
+            79.12338860156179,
+            79.87661139843821
+          ],
+          "mean": 79.5,
+          "n": 30,
+          "sd": 1.0085838484282528
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            -0.0481011977695327,
+            0.631434531102867
+          ],
+          "mean": 0.29166666666666713,
+          "n": 30,
+          "sd": 0.9099150522432585
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            0.009395791397562137,
+            0.5739375419357722
+          ],
+          "mean": 0.29166666666666713,
+          "n": 30,
+          "sd": 0.9099150522432583
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 15,
+          "2": 3,
+          "5": 1
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            3.0931479029203643,
+            5.232598403006673
+          ],
+          "mean": 4.162873152963519,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 402,
+          "sd": 2.864776833424524
+        },
+        "pooled_rate_arm_mean": 0.5958350914205344,
+        "pooled_rate_base_mean": 0.42384053081421497,
+        "power_n": 402,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            16.699146122408216,
+            29.407253809209315
+          ],
+          "mean": 23.053199965808766,
+          "n": 30,
+          "sd": 17.016468713037877
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            2.9586414727225363,
+            4.816467236369592
+          ],
+          "mean": 3.887554354546064,
+          "n": 30,
+          "sd": 2.4876743855586287
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            -36.84329524225337,
+            -17.612464881653423
+          ],
+          "mean": -27.227880061953396,
+          "n": 30,
+          "sd": 25.750554781398872
+        }
+      },
+      "oracle_only": {
+        "common_completed_count": {
+          "ci95": [
+            79.15693476983635,
+            79.90973189683031
+          ],
+          "mean": 79.53333333333333,
+          "n": 30,
+          "sd": 1.0080138659874618
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            0.010574227886313292,
+            0.656092438780354
+          ],
+          "mean": 0.33333333333333365,
+          "n": 30,
+          "sd": 0.8643647591044018
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            0.06519292121171816,
+            0.6014737454549491
+          ],
+          "mean": 0.33333333333333365,
+          "n": 30,
+          "sd": 0.8643647591044018
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 15,
+          "2": 3,
+          "5": 1
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            3.7006256390083943,
+            5.948317612572629
+          ],
+          "mean": 4.824471625790512,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 443,
+          "sd": 3.0097148283081587
+        },
+        "pooled_rate_arm_mean": 0.6958012820512821,
+        "pooled_rate_base_mean": 0.42384053081421497,
+        "power_n": 443,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            37.824778739690046,
+            50.146942600999026
+          ],
+          "mean": 43.985860670344536,
+          "n": 30,
+          "sd": 16.49968043949358
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            3.505152522520958,
+            5.515521567412033
+          ],
+          "mean": 4.510337044966495,
+          "n": 30,
+          "sd": 2.6919335905202773
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            -52.68960109452624,
+            -28.064389355382968
+          ],
+          "mean": -40.376995224954605,
+          "n": 30,
+          "sd": 32.97376410701036
+        }
+      },
+      "placebo": {
+        "common_completed_count": {
+          "ci95": [
+            78.48311152010163,
+            79.58355514656503
+          ],
+          "mean": 79.03333333333333,
+          "n": 30,
+          "sd": 1.473521078171633
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            -0.6641975965339949,
+            0.4141975965339958
+          ],
+          "mean": -0.12499999999999956,
+          "n": 30,
+          "sd": 1.443997683635549
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            -0.5729522445985409,
+            0.32295224459854177
+          ],
+          "mean": -0.12499999999999956,
+          "n": 30,
+          "sd": 1.443997683635549
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 24,
+          "2": 6,
+          "5": 1
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            -11.20161933045145,
+            -8.337564703613381
+          ],
+          "mean": -9.769592017032416,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 716,
+          "sd": 3.8350395787596026
+        },
+        "pooled_rate_arm_mean": 0.6411657114630132,
+        "pooled_rate_base_mean": 0.42384053081421497,
+        "power_n": 716,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            39.731718512547715,
+            54.72554445559426
+          ],
+          "mean": 47.22863148407099,
+          "n": 30,
+          "sd": 20.077101669006375
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            -10.998494698627253,
+            -8.25389251404634
+          ],
+          "mean": -9.626193606336797,
+          "n": 30,
+          "sd": 3.6750898209781204
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            125.25793598303736,
+            148.12177844883647
+          ],
+          "mean": 136.6898572159369,
+          "n": 30,
+          "sd": 30.615247334045257
+        }
+      },
+      "time_only": {
+        "common_completed_count": {
+          "ci95": [
+            79.09866701462079,
+            79.90133298537921
+          ],
+          "mean": 79.5,
+          "n": 30,
+          "sd": 1.0747894741730137
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            0.04723657898780781,
+            0.7027634210121931
+          ],
+          "mean": 0.3750000000000005,
+          "n": 30,
+          "sd": 0.877766562322259
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            0.10270212426113567,
+            0.6472978757388653
+          ],
+          "mean": 0.3750000000000005,
+          "n": 30,
+          "sd": 0.877766562322259
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 17,
+          "2": 3,
+          "5": 1
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            2.4029925720316947,
+            4.298980227718769
+          ],
+          "mean": 3.350986399875232,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 316,
+          "sd": 2.5387740974853528
+        },
+        "pooled_rate_arm_mean": 0.7026739153954344,
+        "pooled_rate_base_mean": 0.42384053081421497,
+        "power_n": 316,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            38.0220275998265,
+            49.61733321753201
+          ],
+          "mean": 43.819680408679254,
+          "n": 30,
+          "sd": 15.526399376260354
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            2.1493228404186757,
+            3.8269399293366035
+          ],
+          "mean": 2.9881313848776396,
+          "n": 30,
+          "sd": 2.2463705383673465
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            -63.651796216122236,
+            -42.71420532717542
+          ],
+          "mean": -53.18300077164883,
+          "n": 30,
+          "sd": 28.035949101863054
+        }
+      },
+      "time_ride_equivalent": {
+        "common_completed_count": {
+          "ci95": [
+            79.15693476983635,
+            79.90973189683031
+          ],
+          "mean": 79.53333333333333,
+          "n": 30,
+          "sd": 1.0080138659874618
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            0.0628185894958268,
+            0.7705147438375073
+          ],
+          "mean": 0.416666666666667,
+          "n": 30,
+          "sd": 0.94762255447363
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            0.12269829322722375,
+            0.7106350401061103
+          ],
+          "mean": 0.416666666666667,
+          "n": 30,
+          "sd": 0.9476225544736301
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 23,
+          "2": 4,
+          "5": 1
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            2.133434919882764,
+            4.018644547781871
+          ],
+          "mean": 3.0760397338323173,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 313,
+          "sd": 2.5243420532217766
+        },
+        "pooled_rate_arm_mean": 0.655320512820513,
+        "pooled_rate_base_mean": 0.42384053081421497,
+        "power_n": 313,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            26.671056213830248,
+            36.15316045980214
+          ],
+          "mean": 31.412108336816193,
+          "n": 30,
+          "sd": 12.696770771224081
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            1.8688021402089403,
+            3.4772820621015903
+          ],
+          "mean": 2.673042101155265,
+          "n": 30,
+          "sd": 2.153794171484996
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            -46.81231982893446,
+            -29.93943907638257
+          ],
+          "mean": -38.375879452658516,
+          "n": 30,
+          "sd": 22.593202269038354
+        }
+      }
+    },
+    "chicago_off": {
+      "energy_oracle": {
+        "common_completed_count": {
+          "ci95": [
+            79.04498930032975,
+            79.82167736633693
+          ],
+          "mean": 79.43333333333334,
+          "n": 30,
+          "sd": 1.0400044208570938
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            -0.22920174850067535,
+            0.479201748500676
+          ],
+          "mean": 0.1250000000000003,
+          "n": 30,
+          "sd": 0.948569703690046
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            -0.1692621949754963,
+            0.4192621949754969
+          ],
+          "mean": 0.1250000000000003,
+          "n": 30,
+          "sd": 0.948569703690046
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 11,
+          "2": 3,
+          "5": 1
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            2.948572078137625,
+            5.228074164481548
+          ],
+          "mean": 4.088323121309586,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 455,
+          "sd": 3.0523093516010307
+        },
+        "pooled_rate_arm_mean": 0.6118106874619199,
+        "pooled_rate_base_mean": 0.42384053081421497,
+        "power_n": 455,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            20.480001148114248,
+            31.502942807141125
+          ],
+          "mean": 25.991471977627686,
+          "n": 30,
+          "sd": 14.759989959896886
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            3.0301437338167894,
+            4.932075280450471
+          ],
+          "mean": 3.98110950713363,
+          "n": 30,
+          "sd": 2.546733113636254
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            -36.854822165187485,
+            -15.70903991805585
+          ],
+          "mean": -26.281931041621668,
+          "n": 30,
+          "sd": 28.314722450357454
+        }
+      }
+    },
+    "chicago_on": {
+      "energy_learned": {
+        "common_completed_count": {
+          "ci95": [
+            79.15693476983635,
+            79.90973189683031
+          ],
+          "mean": 79.53333333333333,
+          "n": 30,
+          "sd": 1.0080138659874618
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            0.010574227886313292,
+            0.656092438780354
+          ],
+          "mean": 0.33333333333333365,
+          "n": 30,
+          "sd": 0.8643647591044018
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            0.06519292121171816,
+            0.6014737454549491
+          ],
+          "mean": 0.33333333333333365,
+          "n": 30,
+          "sd": 0.8643647591044018
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 15,
+          "2": 3,
+          "5": 1
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            2.540991681360417,
+            4.735551999051951
+          ],
+          "mean": 3.6382718402061838,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 422,
+          "sd": 2.938570234469947
+        },
+        "pooled_rate_arm_mean": 0.6315811965811965,
+        "pooled_rate_base_mean": 0.42384053081421497,
+        "power_n": 422,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            26.827572621724443,
+            37.055007535753376
+          ],
+          "mean": 31.94129007873891,
+          "n": 30,
+          "sd": 13.694786865078328
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            2.323080753058761,
+            4.313823389780214
+          ],
+          "mean": 3.3184520714194874,
+          "n": 30,
+          "sd": 2.6656533473244655
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            -46.11037082713379,
+            -29.44235839263726
+          ],
+          "mean": -37.776364609885526,
+          "n": 30,
+          "sd": 22.318878552998193
+        }
+      },
+      "energy_oracle": {
+        "common_completed_count": {
+          "ci95": [
+            79.07770408689518,
+            79.85562924643816
+          ],
+          "mean": 79.46666666666667,
+          "n": 30,
+          "sd": 1.0416609195243758
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            -0.12581264589864571,
+            0.6258126458986462
+          ],
+          "mean": 0.2500000000000002,
+          "n": 30,
+          "sd": 1.0064447498411229
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            -0.06221600274362732,
+            0.5622160027436278
+          ],
+          "mean": 0.2500000000000002,
+          "n": 30,
+          "sd": 1.0064447498411229
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 16,
+          "2": 3,
+          "5": 1
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            3.1657101063470527,
+            5.45158980535402
+          ],
+          "mean": 4.3086499558505365,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 458,
+          "sd": 3.060849131796415
+        },
+        "pooled_rate_arm_mean": 0.6155555555555555,
+        "pooled_rate_base_mean": 0.42384053081421497,
+        "power_n": 458,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            22.578563786559517,
+            33.472126391593065
+          ],
+          "mean": 28.02534508907629,
+          "n": 30,
+          "sd": 14.586748224883376
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            3.115736808672975,
+            5.04049810358777
+          ],
+          "mean": 4.078117456130372,
+          "n": 30,
+          "sd": 2.5773027080185544
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            -38.0443547432977,
+            -15.102023845812699
+          ],
+          "mean": -26.573189294555203,
+          "n": 30,
+          "sd": 30.720345274276404
+        }
+      },
+      "energy_physics": {
+        "common_completed_count": {
+          "ci95": [
+            79.07770408689518,
+            79.85562924643816
+          ],
+          "mean": 79.46666666666667,
+          "n": 30,
+          "sd": 1.0416609195243758
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            -0.17420494035545067,
+            0.5075382736887843
+          ],
+          "mean": 0.16666666666666682,
+          "n": 30,
+          "sd": 0.9128709291752777
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            -0.11652117108891627,
+            0.44985450442224995
+          ],
+          "mean": 0.16666666666666682,
+          "n": 30,
+          "sd": 0.9128709291752777
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 11,
+          "2": 3,
+          "5": 1
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            2.759969504863897,
+            5.0137309479914585
+          ],
+          "mean": 3.8868502264276774,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 445,
+          "sd": 3.0178419973151027
+        },
+        "pooled_rate_arm_mean": 0.602714799820063,
+        "pooled_rate_base_mean": 0.42384053081421497,
+        "power_n": 445,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            18.609461970204126,
+            30.781235198613633
+          ],
+          "mean": 24.69534858440888,
+          "n": 30,
+          "sd": 16.298303683603663
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            2.8070116174895405,
+            4.67124977705834
+          ],
+          "mean": 3.73913069727394,
+          "n": 30,
+          "sd": 2.496260741392811
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            -38.69985513659522,
+            -16.43949073363499
+          ],
+          "mean": -27.569672935115104,
+          "n": 30,
+          "sd": 29.807175367046714
+        }
+      },
+      "error_100": {
+        "common_completed_count": {
+          "ci95": [
+            79.07770408689518,
+            79.85562924643816
+          ],
+          "mean": 79.46666666666667,
+          "n": 30,
+          "sd": 1.0416609195243758
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            -0.12581264589864571,
+            0.6258126458986462
+          ],
+          "mean": 0.2500000000000002,
+          "n": 30,
+          "sd": 1.0064447498411229
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            -0.06221600274362732,
+            0.5622160027436278
+          ],
+          "mean": 0.2500000000000002,
+          "n": 30,
+          "sd": 1.0064447498411229
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 16,
+          "2": 3,
+          "5": 1
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            2.6214847694003733,
+            4.948303623475988
+          ],
+          "mean": 3.784894196438181,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 474,
+          "sd": 3.1156676672174983
+        },
+        "pooled_rate_arm_mean": 0.6227384165542059,
+        "pooled_rate_base_mean": 0.42384053081421497,
+        "power_n": 474,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            24.530122170682844,
+            36.16051410737971
+          ],
+          "mean": 30.345318139031278,
+          "n": 30,
+          "sd": 15.573380820239802
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            2.5790777542212746,
+            4.531972489388799
+          ],
+          "mean": 3.555525121805037,
+          "n": 30,
+          "sd": 2.6149740763803373
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            -33.54330028355717,
+            -13.11264898190445
+          ],
+          "mean": -23.32797463273081,
+          "n": 30,
+          "sd": 27.357144527713153
+        }
+      },
+      "error_1000": {
+        "common_completed_count": {
+          "ci95": [
+            77.91117038604662,
+            79.2221629472867
+          ],
+          "mean": 78.56666666666666,
+          "n": 30,
+          "sd": 1.7554512797005501
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            -1.5480558776906401,
+            -0.20194412230935987
+          ],
+          "mean": -0.875,
+          "n": 30,
+          "sd": 1.8024767443140857
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            -1.4341584478302747,
+            -0.315841552169725
+          ],
+          "mean": -0.8749999999999999,
+          "n": 30,
+          "sd": 1.8024767443140859
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 1781,
+          "2": 22,
+          "5": 2
+        },
+        "illustrative_tost_1pp_pass": false,
+        "per_completed_saving_pp": {
+          "ci95": [
+            -11.990129377898496,
+            -8.975453961806911
+          ],
+          "mean": -10.482791669852704,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 793,
+          "sd": 4.036724519667647
+        },
+        "pooled_rate_arm_mean": 0.6340156797685114,
+        "pooled_rate_base_mean": 0.42384053081421497,
+        "power_n": 793,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            57.779513740246635,
+            72.60828346170892
+          ],
+          "mean": 65.19389860097778,
+          "n": 30,
+          "sd": 19.856087329208336
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            -11.147847066951767,
+            -7.876726786690723
+          ],
+          "mean": -9.512286926821245,
+          "n": 30,
+          "sd": 4.380110499335665
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            106.25547114170202,
+            136.7614514567312
+          ],
+          "mean": 121.5084612992166,
+          "n": 30,
+          "sd": 40.848257851198056
+        }
+      },
+      "error_300": {
+        "common_completed_count": {
+          "ci95": [
+            78.77670750496954,
+            79.68995916169713
+          ],
+          "mean": 79.23333333333333,
+          "n": 30,
+          "sd": 1.222866427231762
+        },
+        "completion_difference_pp": {
+          "ci95": [
+            -0.48531755329576914,
+            0.5686508866291029
+          ],
+          "mean": 0.041666666666666886,
+          "n": 30,
+          "sd": 1.4112896604691505
+        },
+        "completion_difference_pp_90ci": {
+          "ci": [
+            -0.39613900182596196,
+            0.47947233515929577
+          ],
+          "mean": 0.041666666666666886,
+          "n": 30,
+          "sd": 1.4112896604691503
+        },
+        "completion_equivalence_approx_n_by_margin_pp": {
+          "1": 19,
+          "2": 5,
+          "5": 1
+        },
+        "illustrative_tost_1pp_pass": true,
+        "per_completed_saving_pp": {
+          "ci95": [
+            -2.9754088957189944,
+            -0.16257457949632492
+          ],
+          "mean": -1.5689917376076596,
+          "n": 30,
+          "n_for_80pct_power_0p5pp_bonferroni6": 691,
+          "sd": 3.7664543232251173
+        },
+        "pooled_rate_arm_mean": 0.6107826192794548,
+        "pooled_rate_base_mean": 0.42384053081421497,
+        "power_n": 691,
+        "ride_mean_difference_s_conditional": {
+          "ci95": [
+            36.992346574781116,
+            51.0315515387337
+          ],
+          "mean": 44.01194905675741,
+          "n": 30,
+          "sd": 18.79884070176312
+        },
+        "status": "development_only",
+        "total_fleet_saving_pp": {
+          "ci95": [
+            -2.922267135865761,
+            -0.28888249915311937
+          ],
+          "mean": -1.6055748175094402,
+          "n": 30,
+          "sd": 3.5261667892975765
+        },
+        "undefined_energy_pairs": 0,
+        "wait_mean_difference_s_conditional": {
+          "ci95": [
+            11.05337148614774,
+            38.0385818190359
+          ],
+          "mean": 24.54597665259182,
+          "n": 30,
+          "sd": 36.13386026160803
+        }
+      }
+    }
+  },
+  "exact_replays": 6,
+  "historical_sensitivity": {
+    "2024-06-12_22201_energy_oracle": {
+      "status": "completed",
+      "summary": {
+        "auxiliary_wh": 37500.0,
+        "battery_added_wh": 0.0,
+        "battery_deficit_wh": 0.0,
+        "battery_net_depletion_wh": 87237.9252705377,
+        "battery_overflow_wh": 0.0,
+        "battery_wh_per_completed": 436.1896263526885,
+        "battery_wh_per_passenger_km": 147.29892016606382,
+        "charge_sessions": 0,
+        "charging_loss_wh": 0.0,
+        "charging_policy": {
+          "driving_wh_per_km": 350,
+          "target_fraction": 0.8,
+          "trigger_fraction": 0.25
+        },
+        "charging_vehicle_seconds": 0.0,
+        "completed": 200,
+        "completed_charge_sessions": 0,
+        "completion_rate": 1.0,
+        "config_fingerprint": "e1ec9f025b4928cc1a5dc23fdd695ecef92c52ec6e4423df6eabf313f1f65c08",
+        "dispatch_assignments": 200,
+        "dispatch_feasible_pairs": 3783,
+        "dispatch_maximum_matches": 200,
+        "dispatch_rounds": 200,
+        "empty_vehicle_km": 217.58199365515273,
+        "engineering_only": true,
+        "final_battery_wh": 872762.0747294623,
+        "grid_charging_wh": 0.0,
+        "horizon_s": 5400.0,
+        "information_fingerprint": "853e3aaab17ec581bb354f31fa27eea2b58394a6d7508c7a5e8f150d04d5ba25",
+        "information_policy": {
+          "error_field": null,
+          "mode": "oracle",
+          "reference": "deterministic_net_demand_before_soc_clipping",
+          "sigma_wh_per_km": 0.0,
+          "version": "edge_load_information_v1"
+        },
+        "initial_battery_wh": 960000.0,
+        "missing_grade_km": 134.65465933368668,
+        "missing_grade_steps": 4941,
+        "moving_vehicle_seconds": 113062.65671891929,
+        "onboard_at_end": 0,
+        "partial_charge_sessions": 0,
+        "passenger_km": 592.250949105304,
+        "passenger_seconds": 80362.24976072831,
+        "picked_up": 200,
+        "plant_net_demand_wh": 87237.92527053667,
+        "plant_residual_wh": 0.0,
+        "pooled_completed": 0,
+        "pooled_vehicle_km": 0.0,
+        "pooling_rate_completed": 0.0,
+        "prediction_bias_wh": -5.560895651247766e-17,
+        "prediction_mae_wh": 1.2940360098548732e-14,
+        "prediction_n": 32848,
+        "prediction_rmse_wh": 1.6260700663526633e-14,
+        "prediction_scope": "executed_full_road_edges_net_demand",
+        "regen_before_soc_clipping_wh": 1697.0071223966404,
+        "rejected": 0,
+        "requests": 200,
+        "requests_outside_horizon": 0,
+        "reserve_breach_steps": 0,
+        "ride_s_completed": {
+          "mean": 401.81124880364155,
+          "n": 200,
+          "p95": 736.3832674203127
+        },
+        "runner_model": "node_event_constant_speed_v1",
+        "schema_version": 1,
+        "seed": 22201,
+        "stationary_vehicle_seconds": 156937.3432810807,
+        "stranded_vehicles": 0,
+        "traction_wh": 51434.93239293351,
+        "unaccounted_vehicle_seconds": 0.0,
+        "unpicked_at_end": 0,
+        "vehicle_count": 50,
+        "vehicle_km": 809.8329427604565,
+        "vehicles_ever_below_reserve": 0,
+        "wait_s_picked": {
+          "mean": 183.50203479095487,
+          "n": 200,
+          "p95": 455.33929950094443
+        }
+      }
+    },
+    "2024-06-12_22201_time_ride": {
+      "status": "completed",
+      "summary": {
+        "auxiliary_wh": 37500.00000000012,
+        "battery_added_wh": 0.0,
+        "battery_deficit_wh": 0.0,
+        "battery_net_depletion_wh": 86895.51283716706,
+        "battery_overflow_wh": 0.0,
+        "battery_wh_per_completed": 434.47756418583526,
+        "battery_wh_per_passenger_km": 146.72076586527646,
+        "charge_sessions": 0,
+        "charging_loss_wh": 0.0,
+        "charging_policy": {
+          "driving_wh_per_km": 350,
+          "target_fraction": 0.8,
+          "trigger_fraction": 0.25
+        },
+        "charging_vehicle_seconds": 0.0,
+        "completed": 200,
+        "completed_charge_sessions": 0,
+        "completion_rate": 1.0,
+        "config_fingerprint": "01091c3f7c9a7723454b711ee5c77e9df83a2a2e5ba0359f3e1eca0644ed193e",
+        "dispatch_assignments": 200,
+        "dispatch_feasible_pairs": 3926,
+        "dispatch_maximum_matches": 200,
+        "dispatch_rounds": 200,
+        "empty_vehicle_km": 205.49389709305117,
+        "engineering_only": true,
+        "final_battery_wh": 873104.487162833,
+        "grid_charging_wh": 0.0,
+        "horizon_s": 5400.0,
+        "information_fingerprint": "44db6e5e0163569fe2bdabd9b81291f2f43cfaea2f8b5cd6bddee8ec9a020686",
+        "information_policy": {
+          "error_field": null,
+          "mode": "physics",
+          "reference": "deterministic_net_demand_before_soc_clipping",
+          "sigma_wh_per_km": 0.0,
+          "version": "edge_load_information_v1"
+        },
+        "initial_battery_wh": 960000.0,
+        "missing_grade_km": 130.14646682300233,
+        "missing_grade_steps": 4730,
+        "moving_vehicle_seconds": 110262.13579831496,
+        "onboard_at_end": 0,
+        "partial_charge_sessions": 0,
+        "passenger_km": 592.2509491053039,
+        "passenger_seconds": 80362.24976072833,
+        "picked_up": 200,
+        "plant_net_demand_wh": 86895.51283717228,
+        "plant_residual_wh": 0.0,
+        "pooled_completed": 0,
+        "pooled_vehicle_km": 0.0,
+        "pooling_rate_completed": 0.0,
+        "prediction_bias_wh": -0.05101543641752021,
+        "prediction_mae_wh": 0.13779516520237167,
+        "prediction_n": 32234,
+        "prediction_rmse_wh": 0.4561140623038743,
+        "prediction_scope": "executed_full_road_edges_net_demand",
+        "regen_before_soc_clipping_wh": 1669.1570829436741,
+        "rejected": 0,
+        "requests": 200,
+        "requests_outside_horizon": 0,
+        "reserve_breach_steps": 0,
+        "ride_s_completed": {
+          "mean": 401.81124880364166,
+          "n": 200,
+          "p95": 736.3832674203127
+        },
+        "runner_model": "node_event_constant_speed_v1",
+        "schema_version": 1,
+        "seed": 22201,
+        "stationary_vehicle_seconds": 159737.86420168504,
+        "stranded_vehicles": 0,
+        "traction_wh": 51064.66992011615,
+        "unaccounted_vehicle_seconds": 0.0,
+        "unpicked_at_end": 0,
+        "vehicle_count": 50,
+        "vehicle_km": 797.7448461983549,
+        "vehicles_ever_below_reserve": 0,
+        "wait_s_picked": {
+          "mean": 169.4994301879332,
+          "n": 200,
+          "p95": 386.35365955519
+        }
+      }
+    },
+    "2024-06-12_22202_energy_oracle": {
+      "status": "completed",
+      "summary": {
+        "auxiliary_wh": 37500.00000000002,
+        "battery_added_wh": 0.0,
+        "battery_deficit_wh": 0.0,
+        "battery_net_depletion_wh": 91945.56992999534,
+        "battery_overflow_wh": 0.0,
+        "battery_wh_per_completed": 459.7278496499767,
+        "battery_wh_per_passenger_km": 156.83662306702664,
+        "charge_sessions": 0,
+        "charging_loss_wh": 0.0,
+        "charging_policy": {
+          "driving_wh_per_km": 350,
+          "target_fraction": 0.8,
+          "trigger_fraction": 0.25
+        },
+        "charging_vehicle_seconds": 0.0,
+        "completed": 200,
+        "completed_charge_sessions": 0,
+        "completion_rate": 1.0,
+        "config_fingerprint": "716a3ac9af76444645d990f6bf089a4c1f3c8de8217f1db806c9903e883e5e98",
+        "dispatch_assignments": 200,
+        "dispatch_feasible_pairs": 3432,
+        "dispatch_maximum_matches": 200,
+        "dispatch_rounds": 200,
+        "empty_vehicle_km": 309.1862768779254,
+        "engineering_only": true,
+        "final_battery_wh": 868054.4300700047,
+        "grid_charging_wh": 0.0,
+        "horizon_s": 5400.0,
+        "information_fingerprint": "f3571585c50cbe8ba17235582d24e21204419f979700ae92270c36639026975b",
+        "information_policy": {
+          "error_field": null,
+          "mode": "oracle",
+          "reference": "deterministic_net_demand_before_soc_clipping",
+          "sigma_wh_per_km": 0.0,
+          "version": "edge_load_information_v1"
+        },
+        "initial_battery_wh": 960000.0,
+        "missing_grade_km": 137.28002700438492,
+        "missing_grade_steps": 5013,
+        "moving_vehicle_seconds": 126473.1411206198,
+        "onboard_at_end": 0,
+        "partial_charge_sessions": 0,
+        "passenger_km": 586.2506354188774,
+        "passenger_seconds": 81163.7957794367,
+        "picked_up": 200,
+        "plant_net_demand_wh": 91945.56992999301,
+        "plant_residual_wh": 0.0,
+        "pooled_completed": 0,
+        "pooled_vehicle_km": 0.0,
+        "pooling_rate_completed": 0.0,
+        "prediction_bias_wh": -1.0156910897509037e-16,
+        "prediction_mae_wh": 1.2650738654551831e-14,
+        "prediction_n": 36696,
+        "prediction_rmse_wh": 1.593868666746625e-14,
+        "prediction_scope": "executed_full_road_edges_net_demand",
+        "regen_before_soc_clipping_wh": 1984.4018461890153,
+        "rejected": 0,
+        "requests": 200,
+        "requests_outside_horizon": 0,
+        "reserve_breach_steps": 0,
+        "ride_s_completed": {
+          "mean": 405.81897889718346,
+          "n": 200,
+          "p95": 725.7169580163718
+        },
+        "runner_model": "node_event_constant_speed_v1",
+        "schema_version": 1,
+        "seed": 22202,
+        "stationary_vehicle_seconds": 143526.85887938022,
+        "stranded_vehicles": 0,
+        "traction_wh": 56429.97177618212,
+        "unaccounted_vehicle_seconds": 0.0,
+        "unpicked_at_end": 0,
+        "vehicle_count": 50,
+        "vehicle_km": 895.4369122968028,
+        "vehicles_ever_below_reserve": 0,
+        "wait_s_picked": {
+          "mean": 246.5467267059155,
+          "n": 200,
+          "p95": 571.3723938482103
+        }
+      }
+    },
+    "2024-06-12_22202_time_ride": {
+      "status": "completed",
+      "summary": {
+        "auxiliary_wh": 37499.999999999985,
+        "battery_added_wh": 0.0,
+        "battery_deficit_wh": 0.0,
+        "battery_net_depletion_wh": 91917.09789113766,
+        "battery_overflow_wh": 0.0,
+        "battery_wh_per_completed": 459.5854894556883,
+        "battery_wh_per_passenger_km": 156.78805674208382,
+        "charge_sessions": 0,
+        "charging_loss_wh": 0.0,
+        "charging_policy": {
+          "driving_wh_per_km": 350,
+          "target_fraction": 0.8,
+          "trigger_fraction": 0.25
+        },
+        "charging_vehicle_seconds": 0.0,
+        "completed": 200,
+        "completed_charge_sessions": 0,
+        "completion_rate": 1.0,
+        "config_fingerprint": "a785acc7d544da8abefee6f1f94ae4dd2d6e5b115cd80f0b77ffb73be88b85e2",
+        "dispatch_assignments": 200,
+        "dispatch_feasible_pairs": 3499,
+        "dispatch_maximum_matches": 200,
+        "dispatch_rounds": 200,
+        "empty_vehicle_km": 297.37589228606436,
+        "engineering_only": true,
+        "final_battery_wh": 868082.9021088623,
+        "grid_charging_wh": 0.0,
+        "horizon_s": 5400.0,
+        "information_fingerprint": "534d043c439c70752d6ca90f77da6ddee4e9b1040877b372ae6fcb9f535c6ced",
+        "information_policy": {
+          "error_field": null,
+          "mode": "physics",
+          "reference": "deterministic_net_demand_before_soc_clipping",
+          "sigma_wh_per_km": 0.0,
+          "version": "edge_load_information_v1"
+        },
+        "initial_battery_wh": 960000.0,
+        "missing_grade_km": 136.77232924321865,
+        "missing_grade_steps": 4954,
+        "moving_vehicle_seconds": 123170.6590251899,
+        "onboard_at_end": 0,
+        "partial_charge_sessions": 0,
+        "passenger_km": 586.2506354188774,
+        "passenger_seconds": 81163.7957794367,
+        "picked_up": 200,
+        "plant_net_demand_wh": 91917.09789113358,
+        "plant_residual_wh": 0.0,
+        "pooled_completed": 0,
+        "pooled_vehicle_km": 0.0,
+        "pooling_rate_completed": 0.0,
+        "prediction_bias_wh": -0.044170287338272884,
+        "prediction_mae_wh": 0.13406717209494676,
+        "prediction_n": 35942,
+        "prediction_rmse_wh": 0.4769166192343523,
+        "prediction_scope": "executed_full_road_edges_net_demand",
+        "regen_before_soc_clipping_wh": 1908.0260951458458,
+        "rejected": 0,
+        "requests": 200,
+        "requests_outside_horizon": 0,
+        "reserve_breach_steps": 0,
+        "ride_s_completed": {
+          "mean": 405.81897889718346,
+          "n": 200,
+          "p95": 725.7169580163722
+        },
+        "runner_model": "node_event_constant_speed_v1",
+        "schema_version": 1,
+        "seed": 22202,
+        "stationary_vehicle_seconds": 146829.3409748101,
+        "stranded_vehicles": 0,
+        "traction_wh": 56325.12398627951,
+        "unaccounted_vehicle_seconds": 0.0,
+        "unpicked_at_end": 0,
+        "vehicle_count": 50,
+        "vehicle_km": 883.6265277049415,
+        "vehicles_ever_below_reserve": 0,
+        "wait_s_picked": {
+          "mean": 230.03431622876604,
+          "n": 200,
+          "p95": 585.271273809944
+        }
+      }
+    },
+    "2024-06-13_22201_energy_oracle": {
+      "status": "completed",
+      "summary": {
+        "auxiliary_wh": 37500.00000000002,
+        "battery_added_wh": 0.0,
+        "battery_deficit_wh": 0.0,
+        "battery_net_depletion_wh": 92168.5736151583,
+        "battery_overflow_wh": 0.0,
+        "battery_wh_per_completed": 460.8428680757915,
+        "battery_wh_per_passenger_km": 156.9491522479883,
+        "charge_sessions": 0,
+        "charging_loss_wh": 0.0,
+        "charging_policy": {
+          "driving_wh_per_km": 350,
+          "target_fraction": 0.8,
+          "trigger_fraction": 0.25
+        },
+        "charging_vehicle_seconds": 0.0,
+        "completed": 200,
+        "completed_charge_sessions": 0,
+        "completion_rate": 1.0,
+        "config_fingerprint": "db19ecbdab71cd66a39cccf72f8df64618fdfbc126f8b91c7298f3dfc2b86496",
+        "dispatch_assignments": 200,
+        "dispatch_feasible_pairs": 3475,
+        "dispatch_maximum_matches": 200,
+        "dispatch_rounds": 203,
+        "empty_vehicle_km": 305.4938171536221,
+        "engineering_only": true,
+        "final_battery_wh": 867831.4263848417,
+        "grid_charging_wh": 0.0,
+        "horizon_s": 5400.0,
+        "information_fingerprint": "0a3cdf48407aac9b40283e8ca1388ad2a6c82d7347d2b58c39ccf332c3098c21",
+        "information_policy": {
+          "error_field": null,
+          "mode": "oracle",
+          "reference": "deterministic_net_demand_before_soc_clipping",
+          "sigma_wh_per_km": 0.0,
+          "version": "edge_load_information_v1"
+        },
+        "initial_battery_wh": 960000.0,
+        "missing_grade_km": 125.19346766649151,
+        "missing_grade_steps": 4547,
+        "moving_vehicle_seconds": 124257.20999211601,
+        "onboard_at_end": 0,
+        "partial_charge_sessions": 0,
+        "passenger_km": 587.2511720835986,
+        "passenger_seconds": 80714.76446438322,
+        "picked_up": 200,
+        "plant_net_demand_wh": 92168.5736151641,
+        "plant_residual_wh": 0.0,
+        "pooled_completed": 0,
+        "pooled_vehicle_km": 0.0,
+        "pooling_rate_completed": 0.0,
+        "prediction_bias_wh": 3.452205866539897e-17,
+        "prediction_mae_wh": 1.3218677198516367e-14,
+        "prediction_n": 37097,
+        "prediction_rmse_wh": 1.6821230055752455e-14,
+        "prediction_scope": "executed_full_road_edges_net_demand",
+        "regen_before_soc_clipping_wh": 1812.550800408369,
+        "rejected": 0,
+        "requests": 200,
+        "requests_outside_horizon": 0,
+        "reserve_breach_steps": 0,
+        "ride_s_completed": {
+          "mean": 403.5738223219161,
+          "n": 200,
+          "p95": 711.285643311418
+        },
+        "runner_model": "node_event_constant_speed_v1",
+        "schema_version": 1,
+        "seed": 22201,
+        "stationary_vehicle_seconds": 145742.790007884,
+        "stranded_vehicles": 0,
+        "traction_wh": 56481.1244155723,
+        "unaccounted_vehicle_seconds": 0.0,
+        "unpicked_at_end": 0,
+        "vehicle_count": 50,
+        "vehicle_km": 892.7449892372205,
+        "vehicles_ever_below_reserve": 0,
+        "wait_s_picked": {
+          "mean": 239.87620431046045,
+          "n": 200,
+          "p95": 562.2367093441101
+        }
+      }
+    },
+    "2024-06-13_22201_time_ride": {
+      "status": "completed",
+      "summary": {
+        "auxiliary_wh": 37500.0,
+        "battery_added_wh": 0.0,
+        "battery_deficit_wh": 0.0,
+        "battery_net_depletion_wh": 90328.35448789364,
+        "battery_overflow_wh": 0.0,
+        "battery_wh_per_completed": 451.6417724394682,
+        "battery_wh_per_passenger_km": 153.81553717024318,
+        "charge_sessions": 0,
+        "charging_loss_wh": 0.0,
+        "charging_policy": {
+          "driving_wh_per_km": 350,
+          "target_fraction": 0.8,
+          "trigger_fraction": 0.25
+        },
+        "charging_vehicle_seconds": 0.0,
+        "completed": 200,
+        "completed_charge_sessions": 0,
+        "completion_rate": 1.0,
+        "config_fingerprint": "706c860e8c744093190e3f6bde2c452bffa0910fe0d688634893ae8ea78e0f25",
+        "dispatch_assignments": 200,
+        "dispatch_feasible_pairs": 3659,
+        "dispatch_maximum_matches": 200,
+        "dispatch_rounds": 200,
+        "empty_vehicle_km": 274.51918956819867,
+        "engineering_only": true,
+        "final_battery_wh": 869671.6455121064,
+        "grid_charging_wh": 0.0,
+        "horizon_s": 5400.0,
+        "information_fingerprint": "849d7de04aaa37f20575f71d5af677f3608105562ca26711e2e46acbfd5678c8",
+        "information_policy": {
+          "error_field": null,
+          "mode": "physics",
+          "reference": "deterministic_net_demand_before_soc_clipping",
+          "sigma_wh_per_km": 0.0,
+          "version": "edge_load_information_v1"
+        },
+        "initial_battery_wh": 960000.0,
+        "missing_grade_km": 117.8866986965505,
+        "missing_grade_steps": 4317,
+        "moving_vehicle_seconds": 119701.60140738788,
+        "onboard_at_end": 0,
+        "partial_charge_sessions": 0,
+        "passenger_km": 587.2511720835986,
+        "passenger_seconds": 80714.76446438322,
+        "picked_up": 200,
+        "plant_net_demand_wh": 90328.35448789685,
+        "plant_residual_wh": 0.0,
+        "pooled_completed": 0,
+        "pooled_vehicle_km": 0.0,
+        "pooling_rate_completed": 0.0,
+        "prediction_bias_wh": -0.040871790491859454,
+        "prediction_mae_wh": 0.12463263492647196,
+        "prediction_n": 35880,
+        "prediction_rmse_wh": 0.4347669570357586,
+        "prediction_scope": "executed_full_road_edges_net_demand",
+        "regen_before_soc_clipping_wh": 1781.69840240561,
+        "rejected": 0,
+        "requests": 200,
+        "requests_outside_horizon": 0,
+        "reserve_breach_steps": 0,
+        "ride_s_completed": {
+          "mean": 403.5738223219161,
+          "n": 200,
+          "p95": 711.285643311418
+        },
+        "runner_model": "node_event_constant_speed_v1",
+        "schema_version": 1,
+        "seed": 22201,
+        "stationary_vehicle_seconds": 150298.39859261212,
+        "stranded_vehicles": 0,
+        "traction_wh": 54610.05289030238,
+        "unaccounted_vehicle_seconds": 0.0,
+        "unpicked_at_end": 0,
+        "vehicle_count": 50,
+        "vehicle_km": 861.770361651797,
+        "vehicles_ever_below_reserve": 0,
+        "wait_s_picked": {
+          "mean": 215.17809701329597,
+          "n": 200,
+          "p95": 439.9114331825324
+        }
+      }
+    },
+    "2024-06-13_22202_energy_oracle": {
+      "status": "completed",
+      "summary": {
+        "auxiliary_wh": 37500.00000000008,
+        "battery_added_wh": 0.0,
+        "battery_deficit_wh": 0.0,
+        "battery_net_depletion_wh": 84964.35601869844,
+        "battery_overflow_wh": 0.0,
+        "battery_wh_per_completed": 424.8217800934922,
+        "battery_wh_per_passenger_km": 145.53857943027847,
+        "charge_sessions": 0,
+        "charging_loss_wh": 0.0,
+        "charging_policy": {
+          "driving_wh_per_km": 350,
+          "target_fraction": 0.8,
+          "trigger_fraction": 0.25
+        },
+        "charging_vehicle_seconds": 0.0,
+        "completed": 200,
+        "completed_charge_sessions": 0,
+        "completion_rate": 1.0,
+        "config_fingerprint": "fa63215b0fda1d2b540e4461d7ef17ce800d2a67cd084dccc5155860ea013802",
+        "dispatch_assignments": 200,
+        "dispatch_feasible_pairs": 4063,
+        "dispatch_maximum_matches": 200,
+        "dispatch_rounds": 200,
+        "empty_vehicle_km": 205.0624312821476,
+        "engineering_only": true,
+        "final_battery_wh": 875035.6439813016,
+        "grid_charging_wh": 0.0,
+        "horizon_s": 5400.0,
+        "information_fingerprint": "c896797f99d6bd129a1f63220e6cd09e9586beb5f496ac631ca552a48bf9ba2b",
+        "information_policy": {
+          "error_field": null,
+          "mode": "oracle",
+          "reference": "deterministic_net_demand_before_soc_clipping",
+          "sigma_wh_per_km": 0.0,
+          "version": "edge_load_information_v1"
+        },
+        "initial_battery_wh": 960000.0,
+        "missing_grade_km": 108.32478487515026,
+        "missing_grade_steps": 3967,
+        "moving_vehicle_seconds": 111652.51916701088,
+        "onboard_at_end": 0,
+        "partial_charge_sessions": 0,
+        "passenger_km": 583.7926709969115,
+        "passenger_seconds": 81376.26334548793,
+        "picked_up": 200,
+        "plant_net_demand_wh": 84964.35601869662,
+        "plant_residual_wh": 0.0,
+        "pooled_completed": 0,
+        "pooled_vehicle_km": 0.0,
+        "pooling_rate_completed": 0.0,
+        "prediction_bias_wh": 4.815702593798744e-17,
+        "prediction_mae_wh": 1.2308171533155849e-14,
+        "prediction_n": 33050,
+        "prediction_rmse_wh": 1.569410036938326e-14,
+        "prediction_scope": "executed_full_road_edges_net_demand",
+        "regen_before_soc_clipping_wh": 1612.0210388723394,
+        "rejected": 0,
+        "requests": 200,
+        "requests_outside_horizon": 0,
+        "reserve_breach_steps": 0,
+        "ride_s_completed": {
+          "mean": 406.88131672743964,
+          "n": 200,
+          "p95": 687.0303465640422
+        },
+        "runner_model": "node_event_constant_speed_v1",
+        "schema_version": 1,
+        "seed": 22202,
+        "stationary_vehicle_seconds": 158347.48083298912,
+        "stranded_vehicles": 0,
+        "traction_wh": 49076.37705756908,
+        "unaccounted_vehicle_seconds": 0.0,
+        "unpicked_at_end": 0,
+        "vehicle_count": 50,
+        "vehicle_km": 788.8551022790588,
+        "vehicles_ever_below_reserve": 0,
+        "wait_s_picked": {
+          "mean": 171.38127910761474,
+          "n": 200,
+          "p95": 375.2150013079204
+        }
+      }
+    },
+    "2024-06-13_22202_time_ride": {
+      "status": "completed",
+      "summary": {
+        "auxiliary_wh": 37500.000000000065,
+        "battery_added_wh": 0.0,
+        "battery_deficit_wh": 0.0,
+        "battery_net_depletion_wh": 85072.38188177084,
+        "battery_overflow_wh": 0.0,
+        "battery_wh_per_completed": 425.3619094088542,
+        "battery_wh_per_passenger_km": 145.7236209157907,
+        "charge_sessions": 0,
+        "charging_loss_wh": 0.0,
+        "charging_policy": {
+          "driving_wh_per_km": 350,
+          "target_fraction": 0.8,
+          "trigger_fraction": 0.25
+        },
+        "charging_vehicle_seconds": 0.0,
+        "completed": 200,
+        "completed_charge_sessions": 0,
+        "completion_rate": 1.0,
+        "config_fingerprint": "c4c0eee1b039d3a0ad1b37ab150c2087f201d0646572af969a3b0d4954704695",
+        "dispatch_assignments": 200,
+        "dispatch_feasible_pairs": 4104,
+        "dispatch_maximum_matches": 200,
+        "dispatch_rounds": 200,
+        "empty_vehicle_km": 201.6421440441431,
+        "engineering_only": true,
+        "final_battery_wh": 874927.6181182292,
+        "grid_charging_wh": 0.0,
+        "horizon_s": 5400.0,
+        "information_fingerprint": "902f0a2093d2f33a49d5056e44377cf68a76059ede364c26a060b07ae282e444",
+        "information_policy": {
+          "error_field": null,
+          "mode": "physics",
+          "reference": "deterministic_net_demand_before_soc_clipping",
+          "sigma_wh_per_km": 0.0,
+          "version": "edge_load_information_v1"
+        },
+        "initial_battery_wh": 960000.0,
+        "missing_grade_km": 107.09060831016757,
+        "missing_grade_steps": 3913,
+        "moving_vehicle_seconds": 110545.4388305843,
+        "onboard_at_end": 0,
+        "partial_charge_sessions": 0,
+        "passenger_km": 583.7926709969114,
+        "passenger_seconds": 81376.26334548793,
+        "picked_up": 200,
+        "plant_net_demand_wh": 85072.38188177213,
+        "plant_residual_wh": 0.0,
+        "pooled_completed": 0,
+        "pooled_vehicle_km": 0.0,
+        "pooling_rate_completed": 0.0,
+        "prediction_bias_wh": -0.03208053152132833,
+        "prediction_mae_wh": 0.11602836718385048,
+        "prediction_n": 32697,
+        "prediction_rmse_wh": 0.42002782676107747,
+        "prediction_scope": "executed_full_road_edges_net_demand",
+        "regen_before_soc_clipping_wh": 1627.1377991817724,
+        "rejected": 0,
+        "requests": 200,
+        "requests_outside_horizon": 0,
+        "reserve_breach_steps": 0,
+        "ride_s_completed": {
+          "mean": 406.88131672743964,
+          "n": 200,
+          "p95": 687.0303465640422
+        },
+        "runner_model": "node_event_constant_speed_v1",
+        "schema_version": 1,
+        "seed": 22202,
+        "stationary_vehicle_seconds": 159454.56116941568,
+        "stranded_vehicles": 0,
+        "traction_wh": 49199.519680953905,
+        "unaccounted_vehicle_seconds": 2.9103830456733704e-11,
+        "unpicked_at_end": 0,
+        "vehicle_count": 50,
+        "vehicle_km": 785.4348150410542,
+        "vehicles_ever_below_reserve": 0,
+        "wait_s_picked": {
+          "mean": 165.84587742548186,
+          "n": 200,
+          "p95": 343.1301765915441
+        }
+      }
+    }
+  },
+  "merged_counts": {
+    "completed": 738,
+    "not_started_runtime_gate": 0,
+    "runtime_cap": 0
+  },
+  "new_results": 217,
+  "original_counts": {
+    "completed": 521,
+    "not_started_runtime_gate": 184,
+    "runtime_cap": 33
+  },
+  "primary": {
+    "flat_oracle_vs_equivalent": {
+      "ci95": [
+        0.26983701716313646,
+        1.9445831247183842
+      ],
+      "mean": 1.1072100709407604,
+      "n": 30,
+      "power_n": 248,
+      "sd": 2.242526223718951
+    },
+    "flat_oracle_vs_placebo": {
+      "ci95": [
+        11.62382722367661,
+        13.65291647567037
+      ],
+      "mean": 12.63837184967349,
+      "n": 30,
+      "power_n": 362,
+      "sd": 2.717000408201977
+    },
+    "flat_oracle_vs_standard": {
+      "ci95": [
+        3.0931479029203643,
+        5.232598403006673
+      ],
+      "mean": 4.162873152963519,
+      "n": 30,
+      "power_n": 402,
+      "sd": 2.864776833424524
+    },
+    "learned_vs_standard_mean_networks": {
+      "ci95": [
+        2.5345529279295445,
+        4.296638110712872
+      ],
+      "mean": 3.4155955193212084,
+      "n": 30,
+      "power_n": 274,
+      "sd": 2.3594753933099435
+    },
+    "network_contrast_on": {
+      "ci95": [
+        -3.5354414373762317,
+        0.14255682014554694
+      ],
+      "mean": -1.6964423086153424,
+      "n": 30,
+      "power_n": 1179,
+      "sd": 4.924930116915112
+    },
+    "regen_interaction_mean_networks": {
+      "ci95": [
+        -0.3450535801243872,
+        0.5859518867274258
+      ],
+      "mean": 0.12044915330151934,
+      "n": 30,
+      "power_n": 79,
+      "sd": 1.2466392155934725
+    }
+  },
+  "prior_manifest": "3bec73fdf7410bcd71ba9263cb498ad80967cda12cdf2f186e4282d13acb983c",
+  "runtime_probes": 6,
+  "status": "RECOVERY_COMPLETE_NOT_FROZEN"
+}

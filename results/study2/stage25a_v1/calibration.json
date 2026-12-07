@@ -1,0 +1,95 @@
+{
+  "calibration": {
+    "ann_arbor": {
+      "learned": {
+        "cov": 20387882.99101418,
+        "identified": true,
+        "lambda_clipped": 0.6531692987203819,
+        "raw": 0.6531692987203819,
+        "var": 31213780.303140238
+      },
+      "oracle": {
+        "cov": 14580644.915832961,
+        "identified": true,
+        "lambda_clipped": 1.0,
+        "raw": 1.0,
+        "var": 14580644.915832961
+      },
+      "physics": {
+        "cov": 13816499.369650567,
+        "identified": true,
+        "lambda_clipped": 0.9526113058430089,
+        "raw": 0.9526113058430089,
+        "var": 14503816.283624433
+      },
+      "sigma100": {
+        "cov": 14689696.633712396,
+        "identified": true,
+        "lambda_clipped": 0.9378509627358392,
+        "raw": 0.9378509627358392,
+        "var": 15663146.083318554
+      },
+      "sigma300": {
+        "cov": 14907800.069471274,
+        "identified": true,
+        "lambda_clipped": 0.6477558722528745,
+        "raw": 0.6477558722528745,
+        "var": 23014534.80865008
+      }
+    },
+    "chicago": {
+      "learned": {
+        "cov": 4252081.666120358,
+        "identified": true,
+        "lambda_clipped": 0.5764819142071629,
+        "raw": 0.5764819142071629,
+        "var": 7375915.117767843
+      },
+      "oracle": {
+        "cov": 2707445.1229332443,
+        "identified": true,
+        "lambda_clipped": 1.0,
+        "raw": 1.0,
+        "var": 2707445.1229332443
+      },
+      "physics": {
+        "cov": 2509975.6992579564,
+        "identified": true,
+        "lambda_clipped": 1.0,
+        "raw": 1.0647439290299896,
+        "var": 2357351.500979782
+      },
+      "sigma100": {
+        "cov": 2711664.636891442,
+        "identified": true,
+        "lambda_clipped": 0.8795523762912215,
+        "raw": 0.8795523762912215,
+        "var": 3083005.2990427082
+      },
+      "sigma300": {
+        "cov": 2720103.6648078375,
+        "identified": true,
+        "lambda_clipped": 0.45058308888534954,
+        "raw": 0.45058308888534954,
+        "var": 6036852.540420054
+      }
+    }
+  },
+  "confirmatory_authorized": false,
+  "coverage": {
+    "ann_arbor": {
+      "candidates": 69462,
+      "nonempty_rounds": 153,
+      "rounds": 33403
+    },
+    "chicago": {
+      "candidates": 81810,
+      "nonempty_rounds": 135,
+      "rounds": 12481
+    }
+  },
+  "design_sha256": "604e227c86e1c3f40b7687b175bc2b1b9f9bb0efb32b97d8973b8a61cf543c7c",
+  "development_runs": 60,
+  "replays": 20,
+  "status": "DEVELOPMENT_CALIBRATION_COMPLETE_NOT_FROZEN"
+}

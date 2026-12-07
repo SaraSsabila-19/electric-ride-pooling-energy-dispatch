@@ -1,0 +1,24 @@
+{
+  "model_sha256": "9f3a95d8be49d953efbf8f162de2f2a8b2e3e2ad30db257d0d0093209f5d3a97",
+  "outputs": {
+    "chicago.graphml": "dbf722a3b87d5268b80ca4115504255cdade7dbf983b6977970ca958ec738c4e",
+    "chicago_flat_counterfactual.graphml": "5a5550e77996dcac07d292131f4d3e165a5d6cebe7c836bb9d8d8024464ad2ba",
+    "integration_report.json": "bbee110af5d3e7149275f34ad8ecaec2bc319b54e0c7a722cdd824dbd1175fcf",
+    "mapped_trips.json": "629e0da7057fbedc3331d15d241b67ce300031eb18c35d9c76e485ad0f34422b",
+    "requests.json": "6a82e3ea18a0747c39a3ac4242bc07d061b7f7aadf8321603f385f973cbaf041",
+    "smoke_results.json": "88f6c54e5b5e458e840a26a012f62a90e13a3aac6dfa1c102be102de9dc0cff2"
+  },
+  "source_script_sha256": "b0b696e4606ccff8ab7972bbb608c253f9c535a9cc46cd63a7f5b68556c09a4a",
+  "sources": {
+    "dem.json": "7db90e2a79a43d66bac332892b9ed2237452e559c26362ec5736ac994fcb5c50",
+    "dem.json.provenance.json": "2c519fe391d261fc65a091e2b4ae1b6523fae78bf7a22623ecfa19f1ff931d7a",
+    "dem.tif": "d98daded7d52b7a72e58ef949cf249575ff32577d74f471eae58285e4728ccc3",
+    "dem.tif.provenance.json": "778ef391ee9b6df9c9c02a47cf3daeba088610061157bff7d8b1cd72741ff7c9",
+    "osm.json": "a397accfec236291b9c439c8ac4a3ad6208a78f28aba7324bec79dcd5a9a8dbe",
+    "osm.json.provenance.json": "d2f6fa88489a028ed4029ae0da08f4b817f7720a118578dd101a5f294b1943d5",
+    "tnp_count.json": "6eb70e9dbccb0ab8ab85141d7eecd51e0eb16a4fea2c87d852a9f8b070c51d3a",
+    "tnp_count.json.provenance.json": "8d9b0df6eeb9732579bd410b64a0c22fa8b34d17c3a790849e0c2463a807702c",
+    "tnp_rows.json": "d75be4f7cf2c6acaae4110d610c24f8ce4deb43199ea058e1b994f7f537530d4",
+    "tnp_rows.json.provenance.json": "a807a539cd7c2a8d0660139bf364f367acee476209e44d3d544538fe9c19a19e"
+  }
+}

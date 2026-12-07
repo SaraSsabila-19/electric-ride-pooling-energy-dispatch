@@ -1,0 +1,8 @@
+{
+  "native_regret_checks": 8640,
+  "max_absolute_discrepancy": 0.0,
+  "all_round_T0_mean_regret": {
+    "chicago": 1.5468662326137363,
+    "ann_arbor": 3.2281308395899058
+  }
+}

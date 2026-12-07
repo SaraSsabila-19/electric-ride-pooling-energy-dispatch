@@ -1,0 +1,33 @@
+25B local verification: all 54 baseline files verified; audited 25A loaded successfully.
+test_checkpoint_tamper (__main__.Tests.test_checkpoint_tamper) ... ok
+test_config (__main__.Tests.test_config) ... ok
+test_exact_all_arms (__main__.Tests.test_exact_all_arms) ... ok
+test_grid (__main__.Tests.test_grid) ... ok
+test_power (__main__.Tests.test_power) ... ok
+test_power_report (__main__.Tests.test_power_report) ... ok
+test_weights (__main__.Tests.test_weights) ... ok
+test_zero_weight (__main__.Tests.test_zero_weight) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.426s
+
+OK
+test_agreement (__main__.ShadowTests.test_agreement) ... ok
+test_centered (__main__.ShadowTests.test_centered) ... ok
+test_clip (__main__.ShadowTests.test_clip) ... ok
+test_no_global_patch (__main__.ShadowTests.test_no_global_patch) ... ok
+test_objective_scaling (__main__.ShadowTests.test_objective_scaling) ... ok
+test_seed_isolation (__main__.ShadowTests.test_seed_isolation) ... ok
+test_shadow_regret_and_zero_weight (__main__.ShadowTests.test_shadow_regret_and_zero_weight) ... ok
+test_synthetic_exact (__main__.ShadowTests.test_synthetic_exact) ... ok
+test_zero (__main__.ShadowTests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.029s
+
+OK
+energy_oracle completed 24 rejected 0 battery Wh 4747.774
+----------------------------------------------------------------------
+Ran 338 tests in 7.722s
+
+OK

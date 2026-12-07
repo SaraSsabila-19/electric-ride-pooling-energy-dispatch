@@ -1,0 +1,132 @@
+{
+  "method": "per-vehicle chronological observed eligible trip-start day cutoffs, 70/15/15 target; crossing trips embargoed",
+  "external_vehicle": 541,
+  "development_vehicles": [
+    10,
+    455
+  ],
+  "cutoffs": {
+    "10": {
+      "validation_first_day": 237,
+      "test_first_day": 313,
+      "eligible_start_days": 118
+    },
+    "455": {
+      "validation_first_day": 265,
+      "test_first_day": 326,
+      "eligible_start_days": 176
+    }
+  },
+  "counts": {
+    "10": {
+      "train": {
+        "trips": 114,
+        "samples": 83870
+      },
+      "validation": {
+        "trips": 23,
+        "samples": 18416
+      },
+      "test": {
+        "trips": 24,
+        "samples": 18719
+      },
+      "external_vehicle": {
+        "trips": 0,
+        "samples": 0
+      },
+      "boundary_embargo": {
+        "trips": 0,
+        "samples": 0
+      },
+      "quality_excluded": {
+        "trips": 40,
+        "samples": 46252
+      }
+    },
+    "455": {
+      "train": {
+        "trips": 189,
+        "samples": 180215
+      },
+      "validation": {
+        "trips": 37,
+        "samples": 32301
+      },
+      "test": {
+        "trips": 37,
+        "samples": 48244
+      },
+      "external_vehicle": {
+        "trips": 0,
+        "samples": 0
+      },
+      "boundary_embargo": {
+        "trips": 0,
+        "samples": 0
+      },
+      "quality_excluded": {
+        "trips": 30,
+        "samples": 43064
+      }
+    },
+    "541": {
+      "train": {
+        "trips": 0,
+        "samples": 0
+      },
+      "validation": {
+        "trips": 0,
+        "samples": 0
+      },
+      "test": {
+        "trips": 0,
+        "samples": 0
+      },
+      "external_vehicle": {
+        "trips": 10,
+        "samples": 5227
+      },
+      "boundary_embargo": {
+        "trips": 0,
+        "samples": 0
+      },
+      "quality_excluded": {
+        "trips": 0,
+        "samples": 0
+      }
+    }
+  },
+  "quality_rule": "STEP 17C provisional 10 s maximum gap, >=95% duration coverage, positive distance, valid timestamps",
+  "energy_convention": "battery demand = -raw I*V; 410/412 informative SOC diagnostic agreements; two disagreements retained for audit",
+  "gradient_units": "unresolved; no model fitting permitted until confirmed",
+  "input_manifest_sha256": "5860af87cb26f3139516756b64e0b799058f90e09325f3a45a2274b8da5241b5",
+  "input_files": {
+    "bev_samples.csv.gz": {
+      "sha256": "ae7654f6ba401d5dba489560232d9b41708bac0bebd22725755e00098cd201a6",
+      "bytes": 12375543
+    },
+    "intervals.csv.gz": {
+      "sha256": "9b5e2fbc335f17bf2af6bd351817ed58302401085fe7ac28af1fd21bcc267195",
+      "bytes": 17862817
+    },
+    "quality_report.json": {
+      "sha256": "319c94180cff043cbd6a73bfee439959c880ec9926ec9d7bba1bf3dfcda063fa",
+      "bytes": 5117
+    },
+    "schema_report.json": {
+      "sha256": "0f3fbfaf98f1b6e2ef76f1e9303538699dabf0ab509ef92375edf1b1087df022",
+      "bytes": 68253
+    },
+    "source_energy_notebook_code.txt": {
+      "sha256": "0e0b2395b6b23a3df6a02f34dccb9c08bdfd4529df3378ce5c225ea5961fef48",
+      "bytes": 8677
+    },
+    "trip_quality.csv": {
+      "sha256": "1f1f106e283f3f2bd49a1975604df80a2a3170eb63fd499ce7a50e58486f0d97",
+      "bytes": 231221
+    }
+  },
+  "processor_sha256": "848efcd8d8b244ddf7b26e85b4accd810d1af057a2d69ec90971467edf6b3a37",
+  "limitations": "Only 3 same-model vehicles; external evaluation is descriptive (10 candidate trips). Calendar days may overlap across vehicles. Counts are provisional until final measurement quality checks."
+}

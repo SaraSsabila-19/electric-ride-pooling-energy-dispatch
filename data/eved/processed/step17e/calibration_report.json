@@ -1,0 +1,198 @@
+{
+  "status": "development_calibration_only",
+  "fixed_nominal_parameters": {
+    "mass_empty_kg": 1600,
+    "passenger_mass_kg": 75,
+    "capacity": 4,
+    "c_rr": 0.01,
+    "rho_air": 1.225,
+    "c_d": 0.29,
+    "frontal_area_m2": 2.2,
+    "eta_drive": 0.9,
+    "eta_regen": 0.7,
+    "regen_power_max_w": 30000,
+    "aux_power_w": 500,
+    "accel_max": 1.5,
+    "brake_max": 2,
+    "battery_wh": 24000,
+    "reserve_fraction": 0.2,
+    "rotational_mass_factor": 1.05
+  },
+  "fitted_parameters": {
+    "c_rr": 0.011638456850223885,
+    "eta_drive": 0.949837803780929,
+    "eta_regen": 0.6916194182357286,
+    "aux_power_w": 1504.961957233601
+  },
+  "bounds": {
+    "c_rr": [
+      0.004,
+      0.025
+    ],
+    "eta_drive": [
+      0.65,
+      1.0
+    ],
+    "eta_regen": [
+      0.0,
+      0.95
+    ],
+    "aux_power_w": [
+      0.0,
+      5000.0
+    ]
+  },
+  "bound_hits": [],
+  "optimizer": {
+    "message": "`ftol` termination condition is satisfied.",
+    "cost": 11444436105.450407,
+    "nfev": 6
+  },
+  "scores": {
+    "train": {
+      "baseline": {
+        "interval": {
+          "n": 254733,
+          "mae_wh": 0.9810849530098937,
+          "rmse_wh": 1.5148655289905406,
+          "bias_wh": -0.1808536097290364,
+          "measured_wh": 218359.03330208335,
+          "predicted_wh": 172289.6507349767
+        },
+        "block": {
+          "n": 10804,
+          "mae_wh": 8.198939475966299,
+          "rmse_wh": 12.663596628403978,
+          "bias_wh": -4.2641042731494485,
+          "measured_wh": 218359.03330208332,
+          "predicted_wh": 172289.6507349767
+        },
+        "retained_trip": {
+          "n": 303,
+          "mae_wh": 209.81566321718356,
+          "rmse_wh": 363.52357998182356,
+          "bias_wh": -152.0441668881402,
+          "measured_wh": 218359.03330208338,
+          "predicted_wh": 172289.65073497687
+        },
+        "duration_s": 149386.3,
+        "distance_km": 1284.9109278265694
+      },
+      "calibrated": {
+        "interval": {
+          "n": 254733,
+          "mae_wh": 0.9380260338124693,
+          "rmse_wh": 1.4574172826894929,
+          "bias_wh": -0.027597116464949605,
+          "measured_wh": 218359.03330208335,
+          "predicted_wh": 211329.13703361733
+        },
+        "block": {
+          "n": 10804,
+          "mae_wh": 7.669094625126225,
+          "rmse_wh": 11.425938981440376,
+          "bias_wh": -0.6506753302911893,
+          "measured_wh": 218359.03330208332,
+          "predicted_wh": 211329.13703361736
+        },
+        "retained_trip": {
+          "n": 303,
+          "mae_wh": 187.94933893985038,
+          "rmse_wh": 292.49512502345306,
+          "bias_wh": -23.200977783716027,
+          "measured_wh": 218359.03330208338,
+          "predicted_wh": 211329.13703361741
+        },
+        "duration_s": 149386.3,
+        "distance_km": 1284.9109278265694
+      }
+    },
+    "validation": {
+      "baseline": {
+        "interval": {
+          "n": 48997,
+          "mae_wh": 1.045056006435219,
+          "rmse_wh": 1.6394643921069838,
+          "bias_wh": 0.06266006006549993,
+          "measured_wh": 38688.69909722223,
+          "predicted_wh": 41758.85406025153
+        },
+        "block": {
+          "n": 1982,
+          "mae_wh": 6.464623862813146,
+          "rmse_wh": 9.91553727223161,
+          "bias_wh": 1.5490186493588802,
+          "measured_wh": 38688.69909722223,
+          "predicted_wh": 41758.85406025153
+        },
+        "retained_trip": {
+          "n": 60,
+          "mae_wh": 122.55089400212724,
+          "rmse_wh": 179.20099355807997,
+          "bias_wh": 51.169249383821935,
+          "measured_wh": 38688.69909722223,
+          "predicted_wh": 41758.85406025154
+        },
+        "duration_s": 27514.600000000002,
+        "distance_km": 290.51418010135166
+      },
+      "calibrated": {
+        "interval": {
+          "n": 48997,
+          "mae_wh": 1.0372857799012043,
+          "rmse_wh": 1.6034189655537376,
+          "bias_wh": 0.20413233894278363,
+          "measured_wh": 38688.69909722223,
+          "predicted_wh": 48690.57130840179
+        },
+        "block": {
+          "n": 1982,
+          "mae_wh": 7.901713461490993,
+          "rmse_wh": 11.757711254962725,
+          "bias_wh": 5.04635328515619,
+          "measured_wh": 38688.69909722223,
+          "predicted_wh": 48690.57130840179
+        },
+        "retained_trip": {
+          "n": 60,
+          "mae_wh": 175.59248246293814,
+          "rmse_wh": 260.1762706277806,
+          "bias_wh": 166.69787018632647,
+          "measured_wh": 38688.69909722223,
+          "predicted_wh": 48690.571308401806
+        },
+        "duration_s": 27514.600000000002,
+        "distance_km": 290.51418010135166
+      }
+    }
+  },
+  "raw_gradient_diagnostic_training_only": {
+    "n": 47947,
+    "mae_grade_scale_1": 0.023547516144840127,
+    "mae_grade_scale_0.01": 0.02469361826533629,
+    "mae_grade_scale_0.001": 0.02470404719050598
+  },
+  "retained_trips": {
+    "train": 303,
+    "validation": 60
+  },
+  "held_out_outcomes_used": false,
+  "grade_method": "smoothed elevation rise / integrated speed road-arc distance, converted to rise/run; raw gradient not used",
+  "quality_rule": "10s intervals; finite, speed <=55m/s, |a|<=8m/s2, |grade|<=0.25, >=80% of source interval duration and positive distance per trip; stationary auxiliary only",
+  "objective": "soft-L1 robust 30s nominal contiguous block-average power residual with sqrt-duration weighting; no validation tuning",
+  "source_manifests": {
+    "step17c": "5860af87cb26f3139516756b64e0b799058f90e09325f3a45a2274b8da5241b5",
+    "step17d": "efebdf6326f9b6ebe352b3d12a5917b4d89f126681edc063a4f20977d8b0bf9b"
+  },
+  "versions": {
+    "python": "3.14.4",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "source_sha256": {
+    "scripts/step17e_calibrate.py": "7f982988b5320af56109283be00c148b8b9d765765968787d5354a5bcf8b8316",
+    "src/fleets/energy/plant.py": "bfeedc91b159b48e48f38021df2b3d5548341a7b976934cb0a2080d28c96f467",
+    "src/fleets/config.py": "4aba3f2cad9ac2b9e138db341ca55f5014054e633583178cf7319d6e6e4e8dd7",
+    "src/fleets/vehicle.py": "bee0369f6c501f7a17547909f1708d5a2fb89c21c0a837a3ce6c4eab6fa50eaf"
+  }
+}

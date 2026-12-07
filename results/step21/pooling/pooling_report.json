@@ -1,0 +1,513 @@
+{
+  "authorization_for_main_campaign": false,
+  "consent": {
+    "ann_arbor": {
+      "full_candidate": {
+        "authorized": 28,
+        "authorized_fraction": 0.028,
+        "not_authorized": 972,
+        "requests": 1000
+      },
+      "previous_200": {
+        "authorized": 5,
+        "authorized_fraction": 0.025,
+        "not_authorized": 195,
+        "requests": 200
+      },
+      "previous_400": {
+        "authorized": 10,
+        "authorized_fraction": 0.025,
+        "not_authorized": 390,
+        "requests": 400
+      }
+    },
+    "chicago": {
+      "full_candidate": {
+        "authorized": 28,
+        "authorized_fraction": 0.028,
+        "not_authorized": 972,
+        "requests": 1000
+      },
+      "previous_200": {
+        "authorized": 5,
+        "authorized_fraction": 0.025,
+        "not_authorized": 195,
+        "requests": 200
+      },
+      "previous_400": {
+        "authorized": 10,
+        "authorized_fraction": 0.025,
+        "not_authorized": 390,
+        "requests": 400
+      }
+    },
+    "chicago_window_2024-06-12": {
+      "authorized": 28,
+      "authorized_fraction": 0.028,
+      "not_authorized": 972,
+      "requests": 1000
+    },
+    "chicago_window_2024-06-13": {
+      "authorized": 28,
+      "authorized_fraction": 0.028,
+      "not_authorized": 972,
+      "requests": 1000
+    }
+  },
+  "design_sha256": "64985f8c65c51c07e1214a125872998bbfe3a290e6030310257ea6dd39958b5f",
+  "limitations": [
+    "Development-only; no test or main seeds.",
+    "Synthetic paired waves deliberately construct opt-in and identical OD, not evidence of observed pooling prevalence.",
+    "Authorized-only subset, if available, is consent-selected and not representative; Ann Arbor always synthetic.",
+    "Service-feasible shared-pair counts are before common battery screening, repeated across rounds, not unique pairs or assignments.",
+    "Same dispatch and constant-speed plant as prior development; no motion or empirical residual validation.",
+    "Runtime caps preserve unknown outcomes."
+  ],
+  "rows": {
+    "ann_arbor_authorized_subset_energy_oracle": {
+      "battery_net_depletion_wh": 26465.077229460672,
+      "battery_wh_per_completed": 945.1813296235954,
+      "completed": 28,
+      "completion_rate": 1.0,
+      "diagnostics": {
+        "committed_vehicle_pairs": 91,
+        "evaluated_pairs": 168,
+        "service_feasible_pairs": 86,
+        "service_feasible_shared_pairs": 6
+      },
+      "diagnostics_partial": false,
+      "input_requests": 28,
+      "onboard_at_end": 0,
+      "passenger_km": 151.4661335510534,
+      "pooled_completed": 6,
+      "pooled_vehicle_km": 12.7001846603999,
+      "pooling_rate_completed": 0.21428571428571427,
+      "rejected": 0,
+      "requests": 28,
+      "ride_s_completed": {
+        "mean": 420.8870772584955,
+        "n": 28,
+        "p95": 1181.1067381126954
+      },
+      "status": "completed",
+      "summary_sha256": "f7691ae2bf0429e622cc6f87211346bb0fa3dab300002c5b790e020bca9317e6",
+      "unpicked_at_end": 0,
+      "vehicles": 7,
+      "vehicles_ever_below_reserve": 0,
+      "wait_s_picked": {
+        "mean": 414.28977431296056,
+        "n": 28,
+        "p95": 841.329675649099
+      },
+      "wall_s": 2.975671317006345
+    },
+    "ann_arbor_authorized_subset_time_ride": {
+      "battery_net_depletion_wh": 26233.877056787635,
+      "battery_wh_per_completed": 936.9241805995583,
+      "completed": 28,
+      "completion_rate": 1.0,
+      "diagnostics": {
+        "committed_vehicle_pairs": 16,
+        "evaluated_pairs": 88,
+        "service_feasible_pairs": 81,
+        "service_feasible_shared_pairs": 4
+      },
+      "diagnostics_partial": false,
+      "input_requests": 28,
+      "onboard_at_end": 0,
+      "passenger_km": 152.749065738937,
+      "pooled_completed": 5,
+      "pooled_vehicle_km": 16.53125373149212,
+      "pooling_rate_completed": 0.17857142857142858,
+      "rejected": 0,
+      "requests": 28,
+      "ride_s_completed": {
+        "mean": 422.66624231149797,
+        "n": 28,
+        "p95": 1098.764766847787
+      },
+      "status": "completed",
+      "summary_sha256": "8ac596e4b70e3b4096f13542b686af1089d65f8dca7ad45e6ce81da3c39e3904",
+      "unpicked_at_end": 0,
+      "vehicles": 7,
+      "vehicles_ever_below_reserve": 0,
+      "wait_s_picked": {
+        "mean": 417.15650359397836,
+        "n": 28,
+        "p95": 842.2759653505955
+      },
+      "wall_s": 2.1457257559959544
+    },
+    "ann_arbor_negative_time_ride": {
+      "battery_net_depletion_wh": 2219.8022832480456,
+      "battery_wh_per_completed": 1109.9011416240228,
+      "completed": 2,
+      "completion_rate": 1.0,
+      "diagnostics": {
+        "committed_vehicle_pairs": 1,
+        "evaluated_pairs": 3,
+        "service_feasible_pairs": 3,
+        "service_feasible_shared_pairs": 0
+      },
+      "diagnostics_partial": false,
+      "input_requests": 2,
+      "onboard_at_end": 0,
+      "passenger_km": 8.517073646024178,
+      "pooled_completed": 0,
+      "pooled_vehicle_km": 0.0,
+      "pooling_rate_completed": 0.0,
+      "rejected": 0,
+      "requests": 2,
+      "ride_s_completed": {
+        "mean": 347.22554047301116,
+        "n": 2,
+        "p95": 347.2255404730114
+      },
+      "status": "completed",
+      "summary_sha256": "092ec33ac4666ccfa76ae2d6e73a9c267cd84ab3efac2a69443d45fdcd9fa8db",
+      "unpicked_at_end": 0,
+      "vehicles": 1,
+      "vehicles_ever_below_reserve": 0,
+      "wait_s_picked": {
+        "mean": 448.5555770709173,
+        "n": 2,
+        "p95": 877.1111541418346
+      },
+      "wall_s": 0.07709475100273266
+    },
+    "ann_arbor_paired_waves_energy_oracle": {
+      "battery_net_depletion_wh": 55127.0039103102,
+      "battery_wh_per_completed": 689.0875488788776,
+      "completed": 80,
+      "completion_rate": 1.0,
+      "diagnostics": {
+        "committed_vehicle_pairs": 800,
+        "evaluated_pairs": 2400,
+        "service_feasible_pairs": 2068,
+        "service_feasible_shared_pairs": 326
+      },
+      "diagnostics_partial": false,
+      "input_requests": 80,
+      "onboard_at_end": 0,
+      "passenger_km": 410.99365102733884,
+      "pooled_completed": 52,
+      "pooled_vehicle_km": 63.14226681128604,
+      "pooling_rate_completed": 0.65,
+      "rejected": 0,
+      "requests": 80,
+      "ride_s_completed": {
+        "mean": 442.05564815511195,
+        "n": 80,
+        "p95": 758.8845278435219
+      },
+      "status": "completed",
+      "summary_sha256": "322d6be8343538dea0a4eabbfd3f761b79499fef2ed26c1cc482f569a3ecd578",
+      "unpicked_at_end": 0,
+      "vehicles": 20,
+      "vehicles_ever_below_reserve": 0,
+      "wait_s_picked": {
+        "mean": 357.3629284387756,
+        "n": 80,
+        "p95": 741.9073093055731
+      },
+      "wall_s": 6.550951880009961
+    },
+    "ann_arbor_paired_waves_time_ride": {
+      "battery_net_depletion_wh": 57629.91543072508,
+      "battery_wh_per_completed": 720.3739428840635,
+      "completed": 80,
+      "completion_rate": 1.0,
+      "diagnostics": {
+        "committed_vehicle_pairs": 840,
+        "evaluated_pairs": 2440,
+        "service_feasible_pairs": 2046,
+        "service_feasible_shared_pairs": 326
+      },
+      "diagnostics_partial": false,
+      "input_requests": 80,
+      "onboard_at_end": 0,
+      "passenger_km": 387.7482519139517,
+      "pooled_completed": 28,
+      "pooled_vehicle_km": 40.30705400881631,
+      "pooling_rate_completed": 0.35,
+      "rejected": 0,
+      "requests": 80,
+      "ride_s_completed": {
+        "mean": 402.60732554975505,
+        "n": 80,
+        "p95": 632.0564136665571
+      },
+      "status": "completed",
+      "summary_sha256": "b528569a2372db7f4ac77cb4af4d8b237121a237c4961628b09bb4cd4c19e834",
+      "unpicked_at_end": 0,
+      "vehicles": 20,
+      "vehicles_ever_below_reserve": 0,
+      "wait_s_picked": {
+        "mean": 419.1816131636825,
+        "n": 80,
+        "p95": 858.0879221555233
+      },
+      "wall_s": 6.5948773980053375
+    },
+    "ann_arbor_positive_time_ride": {
+      "battery_net_depletion_wh": 1155.257920045704,
+      "battery_wh_per_completed": 577.628960022852,
+      "completed": 2,
+      "completion_rate": 1.0,
+      "diagnostics": {
+        "committed_vehicle_pairs": 1,
+        "evaluated_pairs": 3,
+        "service_feasible_pairs": 3,
+        "service_feasible_shared_pairs": 1
+      },
+      "diagnostics_partial": false,
+      "input_requests": 2,
+      "onboard_at_end": 0,
+      "passenger_km": 8.51707364602418,
+      "pooled_completed": 2,
+      "pooled_vehicle_km": 4.25853682301209,
+      "pooling_rate_completed": 1.0,
+      "rejected": 0,
+      "requests": 2,
+      "ride_s_completed": {
+        "mean": 364.72554047301094,
+        "n": 2,
+        "p95": 382.22554047301094
+      },
+      "status": "completed",
+      "summary_sha256": "766c91c3a1c60c0b02f3a0d6c6d3f953b99593f0a395f6cbf6f91e0c1d21574b",
+      "unpicked_at_end": 0,
+      "vehicles": 1,
+      "vehicles_ever_below_reserve": 0,
+      "wait_s_picked": {
+        "mean": 30.0,
+        "n": 2,
+        "p95": 40.0
+      },
+      "wall_s": 0.030919377008103766
+    },
+    "chicago_authorized_subset_energy_oracle": {
+      "battery_net_depletion_wh": 12830.435477629515,
+      "battery_wh_per_completed": 458.2298384867684,
+      "completed": 28,
+      "completion_rate": 1.0,
+      "diagnostics": {
+        "committed_vehicle_pairs": 8,
+        "evaluated_pairs": 84,
+        "service_feasible_pairs": 81,
+        "service_feasible_shared_pairs": 3
+      },
+      "diagnostics_partial": false,
+      "input_requests": 28,
+      "onboard_at_end": 0,
+      "passenger_km": 74.7574905483883,
+      "pooled_completed": 2,
+      "pooled_vehicle_km": 1.10625581851524,
+      "pooling_rate_completed": 0.07142857142857142,
+      "rejected": 0,
+      "requests": 28,
+      "ride_s_completed": {
+        "mean": 386.97819848539115,
+        "n": 28,
+        "p95": 843.1101045185787
+      },
+      "status": "completed",
+      "summary_sha256": "9d27c04dea1711b983ba9043e5e219179c4b70639a3f065062f681490a16ff6c",
+      "unpicked_at_end": 0,
+      "vehicles": 7,
+      "vehicles_ever_below_reserve": 0,
+      "wait_s_picked": {
+        "mean": 357.2657017689868,
+        "n": 28,
+        "p95": 755.706631551659
+      },
+      "wall_s": 1.0370852509950055
+    },
+    "chicago_authorized_subset_time_ride": {
+      "battery_net_depletion_wh": 12908.367922007481,
+      "battery_wh_per_completed": 461.0131400716958,
+      "completed": 28,
+      "completion_rate": 1.0,
+      "diagnostics": {
+        "committed_vehicle_pairs": 9,
+        "evaluated_pairs": 84,
+        "service_feasible_pairs": 80,
+        "service_feasible_shared_pairs": 2
+      },
+      "diagnostics_partial": false,
+      "input_requests": 28,
+      "onboard_at_end": 0,
+      "passenger_km": 74.59289361065181,
+      "pooled_completed": 0,
+      "pooled_vehicle_km": 0.0,
+      "pooling_rate_completed": 0.0,
+      "rejected": 0,
+      "requests": 28,
+      "ride_s_completed": {
+        "mean": 381.5133021395988,
+        "n": 28,
+        "p95": 752.8417618655276
+      },
+      "status": "completed",
+      "summary_sha256": "4c2567984cd21eaf6350773ac089179fec7f6eaed894acb9fda369924495dca0",
+      "unpicked_at_end": 0,
+      "vehicles": 7,
+      "vehicles_ever_below_reserve": 0,
+      "wait_s_picked": {
+        "mean": 368.3641551161497,
+        "n": 28,
+        "p95": 762.4648166492361
+      },
+      "wall_s": 0.9284395209979266
+    },
+    "chicago_negative_time_ride": {
+      "battery_net_depletion_wh": 1001.8990639799085,
+      "battery_wh_per_completed": 500.94953198995427,
+      "completed": 2,
+      "completion_rate": 1.0,
+      "diagnostics": {
+        "committed_vehicle_pairs": 1,
+        "evaluated_pairs": 3,
+        "service_feasible_pairs": 3,
+        "service_feasible_shared_pairs": 0
+      },
+      "diagnostics_partial": false,
+      "input_requests": 2,
+      "onboard_at_end": 0,
+      "passenger_km": 3.0695512245893863,
+      "pooled_completed": 0,
+      "pooled_vehicle_km": 0.0,
+      "pooling_rate_completed": 0.0,
+      "rejected": 0,
+      "requests": 2,
+      "ride_s_completed": {
+        "mean": 227.4931251909683,
+        "n": 2,
+        "p95": 227.49312519096833
+      },
+      "status": "completed",
+      "summary_sha256": "2b8588fb60467fcbc4673314c4a094094d02d177849d8ae619132538f5af7811",
+      "unpicked_at_end": 0,
+      "vehicles": 1,
+      "vehicles_ever_below_reserve": 0,
+      "wait_s_picked": {
+        "mean": 264.6225440060665,
+        "n": 2,
+        "p95": 509.24508801213307
+      },
+      "wall_s": 0.019349430003785528
+    },
+    "chicago_paired_waves_energy_oracle": {
+      "battery_net_depletion_wh": 30893.88838570109,
+      "battery_wh_per_completed": 386.17360482126367,
+      "completed": 80,
+      "completion_rate": 1.0,
+      "diagnostics": {
+        "committed_vehicle_pairs": 800,
+        "evaluated_pairs": 2400,
+        "service_feasible_pairs": 2105,
+        "service_feasible_shared_pairs": 306
+      },
+      "diagnostics_partial": false,
+      "input_requests": 80,
+      "onboard_at_end": 0,
+      "passenger_km": 226.03464562468866,
+      "pooled_completed": 44,
+      "pooled_vehicle_km": 38.373019536824714,
+      "pooling_rate_completed": 0.55,
+      "rejected": 0,
+      "requests": 80,
+      "ride_s_completed": {
+        "mean": 420.94613368158525,
+        "n": 80,
+        "p95": 778.0905813034142
+      },
+      "status": "completed",
+      "summary_sha256": "90990c48a6363d8645e6b21f2ee2f454be78d5a1be99d619cd6189b30c9d37f7",
+      "unpicked_at_end": 0,
+      "vehicles": 20,
+      "vehicles_ever_below_reserve": 0,
+      "wait_s_picked": {
+        "mean": 387.7380146841184,
+        "n": 80,
+        "p95": 826.5862469147071
+      },
+      "wall_s": 4.10757630498847
+    },
+    "chicago_paired_waves_time_ride": {
+      "battery_net_depletion_wh": 32618.00829082394,
+      "battery_wh_per_completed": 407.7251036352992,
+      "completed": 80,
+      "completion_rate": 1.0,
+      "diagnostics": {
+        "committed_vehicle_pairs": 800,
+        "evaluated_pairs": 2400,
+        "service_feasible_pairs": 2079,
+        "service_feasible_shared_pairs": 290
+      },
+      "diagnostics_partial": false,
+      "input_requests": 80,
+      "onboard_at_end": 0,
+      "passenger_km": 222.38007158772845,
+      "pooled_completed": 22,
+      "pooled_vehicle_km": 20.936077794077818,
+      "pooling_rate_completed": 0.275,
+      "rejected": 0,
+      "requests": 80,
+      "ride_s_completed": {
+        "mean": 397.05935800450095,
+        "n": 80,
+        "p95": 623.2903097466028
+      },
+      "status": "completed",
+      "summary_sha256": "b45a104a91356ce4f463ae57ae8610b0a0b9168c7e4f3dc0dde1bcc07bb04b62",
+      "unpicked_at_end": 0,
+      "vehicles": 20,
+      "vehicles_ever_below_reserve": 0,
+      "wait_s_picked": {
+        "mean": 430.8379194762798,
+        "n": 80,
+        "p95": 848.1196238136338
+      },
+      "wall_s": 4.101333494996652
+    },
+    "chicago_positive_time_ride": {
+      "battery_net_depletion_wh": 832.7283459191094,
+      "battery_wh_per_completed": 416.3641729595547,
+      "completed": 2,
+      "completion_rate": 1.0,
+      "diagnostics": {
+        "committed_vehicle_pairs": 1,
+        "evaluated_pairs": 3,
+        "service_feasible_pairs": 3,
+        "service_feasible_shared_pairs": 1
+      },
+      "diagnostics_partial": false,
+      "input_requests": 2,
+      "onboard_at_end": 0,
+      "passenger_km": 3.0695512245893855,
+      "pooled_completed": 2,
+      "pooled_vehicle_km": 1.5347756122946927,
+      "pooling_rate_completed": 1.0,
+      "rejected": 0,
+      "requests": 2,
+      "ride_s_completed": {
+        "mean": 244.99312519096827,
+        "n": 2,
+        "p95": 262.49312519096827
+      },
+      "status": "completed",
+      "summary_sha256": "f5b14327db8aaf3bb6cb5084fd180917ebc123ee3359f5c3e8f3480e6e7f10b1",
+      "unpicked_at_end": 0,
+      "vehicles": 1,
+      "vehicles_ever_below_reserve": 0,
+      "wait_s_picked": {
+        "mean": 30.0,
+        "n": 2,
+        "p95": 40.0
+      },
+      "wall_s": 0.01246623600309249
+    }
+  },
+  "status": "development_only"
+}

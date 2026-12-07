@@ -1,0 +1,11 @@
+# STEP 21 — Exact predictor memoization (development only)
+
+Profiling of the high-load workload showed repeated `evaluate_plan` and `predict_segment` calls. This additive script temporarily wraps the runner's built-in deterministic ranking adapters with a bounded per-run cache (131,072 entries), indexed by the full immutable RoadSegment and integer hypothetical load under one fixed vehicle parameter object. Other parameter identities and unexpected inputs use the original function. The original scalar is retained; summation order, dispatch cadence, feasibility checks, tie seeds, objectives, physical plant and SOC are unchanged. The wrapper is sequential-only and restored on exit; it is not a general-purpose wrapper for arbitrary stateful predictors. Existing simulator source files and prior result manifests remain untouched.
+
+## Local execution
+
+Run the new synthetic tests, existing regression tests and `scripts/step21_memo.py` with `PYTHONPATH=src`. The latter checks previous workload, network, demand, model and source manifests. Uses the same development seed and same cases as STEP21 workload, with a 90 s wall-clock cap per run. Two cities, eight runs each: 200/50 with time, oracle, learned and error_1000; 400/100 and 200/20 with time and oracle. No repeat of the 1,000-request trials. Six successful prior runs must reproduce the summary, assignment and completed-ID hashes exactly. An unexpected mismatch or timeout on a formerly completed replay stops the audit; otherwise timeout outcomes are null. Each completed job or runtime-cap record is saved as a verified checkpoint. Same command resumes the same design. Cache metrics, pooling, service and energy outcomes are reported separately. No new dependencies, raw downloads or full backup. Output directory: results/step21/memo.
+
+## Interpretation
+
+Synthetic equivalence is not a guarantee of real-network speedup. The 200/50 configuration is only a candidate, not selected by favorable savings. Evaluate pooling rates and utilization before any final scale choice. Ann Arbor demand is synthetic; speed/grade validation, realistic kinetic motion, empirical residual treatment, full-scale pilot, statistical design and protocol freeze remain pending. All results are development-only. No confirmatory runs authorized. No results from timed-out runs are imputed.

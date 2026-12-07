@@ -1,0 +1,39 @@
+test_agreement (__main__.ShadowTests.test_agreement) ... ok
+test_centered (__main__.ShadowTests.test_centered) ... ok
+test_clip (__main__.ShadowTests.test_clip) ... ok
+test_no_global_patch (__main__.ShadowTests.test_no_global_patch) ... ok
+test_objective_scaling (__main__.ShadowTests.test_objective_scaling) ... ok
+test_seed_isolation (__main__.ShadowTests.test_seed_isolation) ... ok
+test_shadow_regret_and_zero_weight (__main__.ShadowTests.test_shadow_regret_and_zero_weight) ... ok
+test_synthetic_exact (__main__.ShadowTests.test_synthetic_exact) ... ok
+test_zero (__main__.ShadowTests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.042s
+
+OK
+test_checkpoint_tamper (__main__.Tests.test_checkpoint_tamper) ... ok
+test_config (__main__.Tests.test_config) ... ok
+test_exact_all_arms (__main__.Tests.test_exact_all_arms) ... ok
+test_grid (__main__.Tests.test_grid) ... ok
+test_power (__main__.Tests.test_power) ... ok
+test_power_report (__main__.Tests.test_power_report) ... ok
+test_weights (__main__.Tests.test_weights) ... ok
+test_zero_weight (__main__.Tests.test_zero_weight) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.446s
+
+OK
+test_freeze_no_run (__main__.Tests.test_freeze_no_run) ... STUDY2 25C FROZEN — 360 SEEDS; 7200 JOBS; ZERO CONFIRMATORY RUNS
+PROTOCOL SHA256 f5634a69e68071f632761ff23f9db55f1fb6ef64a1c505f2084cb6156015276f FREEZE MANIFEST SHA256 949a509ce39511b65609b3c438e1920f7c7d6e49b4257182b02cbf4dac6e13a5
+ok
+test_grid (__main__.Tests.test_grid) ... ok
+test_missing_constant (__main__.Tests.test_missing_constant) ... ok
+test_primary (__main__.Tests.test_primary) ... ok
+test_reject_approval (__main__.Tests.test_reject_approval) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.055s
+
+OK

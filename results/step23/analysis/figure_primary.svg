@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="403" viewBox="0 0 1000 403">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#222"><text x="20" y="28" font-size="21" font-weight="bold">Primary confirmatory contrasts</text><text x="20" y="51" font-size="13">Bonferroni simultaneous 99.1667% intervals; zero and +1 pp reference lines</text>
+<line x1="441.68597371415456" x2="441.68597371415456" y1="68" y2="363" stroke="#888" stroke-dasharray="6 4"/>
+<line x1="477.8409411195588" x2="477.8409411195588" y1="68" y2="363" stroke="#888" stroke-dasharray="2 4"/>
+<text x="20" y="89" font-size="15">Flat oracle vs standard</text>
+<line x1="584.5081514451443" x2="608.8391688600257" y1="84" y2="84" stroke="#1f567d" stroke-width="2.5"/><circle cx="596.673660152585" cy="84" r="5" fill="#1f567d"/><text x="584.5081514451443" y="102" font-size="11">4.29 [3.95, 4.62]</text>
+<text x="20" y="137" font-size="15">Flat oracle vs equivalent</text>
+<line x1="484.1313988876623" x2="507.0783908855411" y1="132" y2="132" stroke="#1f567d" stroke-width="2.5"/><circle cx="495.6048948866017" cy="132" r="5" fill="#1f567d"/><text x="484.1313988876623" y="150" font-size="11">1.49 [1.17, 1.81]</text>
+<text x="20" y="185" font-size="15">Flat oracle vs placebo</text>
+<line x1="858.6369667455209" x2="890.8333333333333" y1="180" y2="180" stroke="#1f567d" stroke-width="2.5"/><circle cx="874.7351500394271" cy="180" r="5" fill="#1f567d"/><text x="815" y="198" font-size="11">11.98 [11.53, 12.42]</text>
+<text x="20" y="233" font-size="15">Ann Arbor minus Chicago</text>
+<line x1="399.1666666666667" x2="443.1334488767149" y1="228" y2="228" stroke="#1f567d" stroke-width="2.5"/><circle cx="421.1500577716908" cy="228" r="5" fill="#1f567d"/><text x="399.1666666666667" y="246" font-size="11">-0.57 [-1.18, 0.04]</text>
+<text x="20" y="281" font-size="15">Mean regeneration interaction</text>
+<line x1="431.58499191207716" x2="444.7439632784771" y1="276" y2="276" stroke="#1f567d" stroke-width="2.5"/><circle cx="438.16447759527716" cy="276" r="5" fill="#1f567d"/><text x="431.58499191207716" y="294" font-size="11">-0.10 [-0.28, 0.08]</text>
+<text x="20" y="329" font-size="15">Mean learned vs standard</text>
+<line x1="570.029473255958" x2="591.6190228299157" y1="324" y2="324" stroke="#1f567d" stroke-width="2.5"/><circle cx="580.8242480429369" cy="324" r="5" fill="#1f567d"/><text x="570.029473255958" y="342" font-size="11">3.85 [3.55, 4.15]</text>
+<line x1="350" x2="940" y1="363" y2="363" stroke="#222"/>
+<text x="350.0" y="379" text-anchor="middle" font-size="11">-2.5</text>
+<text x="468.0" y="379" text-anchor="middle" font-size="11">0.7</text>
+<text x="586.0" y="379" text-anchor="middle" font-size="11">4.0</text>
+<text x="704.0" y="379" text-anchor="middle" font-size="11">7.3</text>
+<text x="822.0" y="379" text-anchor="middle" font-size="11">10.5</text>
+<text x="940.0" y="379" text-anchor="middle" font-size="11">13.8</text>
+<text x="645.0" y="396" text-anchor="middle" font-size="12">Effect (percentage points)</text></g></svg>

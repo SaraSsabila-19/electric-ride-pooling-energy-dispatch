@@ -1,0 +1,3 @@
+# License status — release candidate
+
+A public software license has not yet been approved by the author(s) or institution. This package is for private preparation and review. Before making it public, obtain confirmation of code ownership, any third-party code requirements, and a suitable license. MIT is a possible choice for original code only if authorized; it is not currently granted. Dataset and derived artifact permissions must be reviewed separately. Retain all applicable attribution and notices. Do not create a LICENSE file or publish the repository until the rights holders have confirmed the choice.

@@ -1,0 +1,6 @@
+35 frozen source hashes verified: results/step21/freeze/protocol.json
+62 frozen source hashes verified: results/study2/freeze_v1/protocol.json
+Study 1: 13,992 unique runs; 6 primary effects and Holm/Bonferroni results verified.
+Study 2: 7,200 runs; 8 primary effects, Holm/Bonferroni results and mean service gates verified.
+First-round post hoc: 88 paired intervals reproduced from saved seed regret table (not a candidate-level rerun).
+Compact evidence audit PASS; no simulations executed.

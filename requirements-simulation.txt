@@ -1,0 +1,8 @@
+# Frozen campaign runtime: CPython 3.14.4.
+# Exact four freeze-checked versions, TIFF version from STEP19 documentation.
+numpy==2.4.6
+scipy==1.17.1
+networkx==3.6.1
+tifffile==2026.5.15
+# Optional YAML configuration reader; original full pip freeze unavailable.
+PyYAML==6.0.3

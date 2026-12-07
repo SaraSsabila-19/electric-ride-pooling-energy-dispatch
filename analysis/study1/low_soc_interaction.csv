@@ -1,0 +1,5 @@
+city,arm,analysis,saving_difference_pp,saving_difference_pp_lo,saving_difference_pp_hi,saving_difference_pp_n
+chicago,energy_oracle,post_review_exploratory_low_minus_high,-2.809671721402713,-4.314180871189114,-1.3051625716163113,30
+chicago,energy_learned,post_review_exploratory_low_minus_high,-1.1565052569847625,-2.7885605612366406,0.47555004726711547,30
+ann_arbor,energy_oracle,post_review_exploratory_low_minus_high,-4.208570667290069,-6.23728357059747,-2.1798577639826684,30
+ann_arbor,energy_learned,post_review_exploratory_low_minus_high,-4.60645607958258,-6.116639876730919,-3.0962722824342412,30
